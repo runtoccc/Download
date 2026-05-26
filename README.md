@@ -216,9 +216,10 @@ Targets:
 D:\Anaconda\envs\oacess\python.exe -m pip install -r requirements.txt
 ```
 
-## Test
+## Shell Helpers
 
-```powershell
-D:\Anaconda\envs\oacess\python.exe -m py_compile 1.py
-D:\Anaconda\envs\oacess\python.exe -m unittest discover -s tests -v
-```
+`1.sh` is a minimal wrapper that recreates required runtime directories and then runs `1.py`.
+
+`monitor_pmc.sh` tails `nohup.out`.
+
+`monitor_pmc_color.sh` tails `nohup.out` with simple color highlighting for common statuses.

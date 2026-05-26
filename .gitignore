@@ -1,24 +1,34 @@
 __pycache__/
-tests/__pycache__/
 *.pyc
 *.pyo
 *.pyd
 
-outputs/
+outputs/*
 handoff/
+nohup.out
 
-data/archive/
-data/cache/
+data/archive/*
+data/cache/*
+data/exports/*
 data/manifests/
 data/processed/
-data/raw/
-data/manifest.csv
-data/pmc_manifest.csv
-data/pmc_targets.csv
+data/raw/pmc/logs/*
+data/raw/pmc/oa_tgz/*
+data/raw/pmc/pdf/*
+data/raw/pmc/xml/*
 data/*.tmp
 
 !.gitkeep
 !data/.gitkeep
 !configs/.gitkeep
+!outputs/.gitkeep
+!data/archive/.gitkeep
+!data/cache/.gitkeep
+!data/exports/.gitkeep
+!data/raw/pmc/logs/.gitkeep
+!data/raw/pmc/logs/download_results.csv
+!data/raw/pmc/oa_tgz/.gitkeep
+!data/raw/pmc/pdf/.gitkeep
+!data/raw/pmc/xml/.gitkeep
 !data/input/
 !data/input/**
