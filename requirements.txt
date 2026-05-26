@@ -1,0 +1,8 @@
+requests>=2.31.0
+tqdm>=4.66.0
+urllib3>=2.0.0
+
+# Optional tools discussed before, but NOT required by 1.py:
+# pubget
+# paperscraper
+# pmc-downloader

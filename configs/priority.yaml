@@ -1,0 +1,27 @@
+# 下载优先级：只走合法 OA 路径。
+# XML/tgz 优先，PDF 兜底，HTML 再兜底。
+identifier_priority:
+  - doi
+  - pmcid
+  - pmid
+  - openalex_id
+  - title_hash
+
+oa_discovery_priority:
+  - pmc_oa_tgz
+  - pmc_oa_pdf
+  - unpaywall_pdf
+  - unpaywall_landing
+  - openalex_pdf
+  - openalex_landing
+
+download_format_priority:
+  - xml
+  - pdf
+  - html
+
+notes:
+  - PMID 是 PubMed 题录 ID，不等于全文。
+  - PMCID 是 PMC 全文记录 ID，但不等于一定属于 OA subset。
+  - DOI 是长期跨库合并和去重的主键，但老文献可能没有 DOI。
+  - 只下载 PMC OA、Unpaywall OA、OpenAlex 标记的 OA 位置；非 OA 只保留元数据。
