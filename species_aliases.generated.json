@@ -1,0 +1,2053 @@
+{
+  "Ameiurus melas": {
+    "status": "completed",
+    "error": "",
+    "generated_at": "2026-05-29T17:17:49+00:00",
+    "model": "deepseek-v4-flash",
+    "raw_model_output": "{ \"accepted_name\": \"Ameiurus melas\", \"synonyms\": [\"Ictalurus melas\", \"Silurus melas\", \"Ameiurus melas melas\"], \"historical_names\": [\"Silurus melas\", \"Pimelodus melas\", \"Amiurus melas\"], \"common_names\": [\"Black bullhead\", \"Bullhead catfish\", \"Horned pout\", \"Mudcat\"], \"spelling_variants\": [\"Ameirus melas\", \"Ameiurus melus\", \"Amiurus melas\"], \"abbreviations\": [] }",
+    "filter_notes": [
+      "filtered_common_name_genus_only:Mudcat"
+    ],
+    "accepted_name": "Ameiurus melas",
+    "synonyms": [
+      "Ictalurus melas",
+      "Silurus melas",
+      "Ameiurus melas melas"
+    ],
+    "historical_names": [
+      "Silurus melas",
+      "Pimelodus melas",
+      "Amiurus melas"
+    ],
+    "common_names": [
+      "Black bullhead",
+      "Bullhead catfish",
+      "Horned pout"
+    ],
+    "spelling_variants": [
+      "Ameirus melas",
+      "Ameiurus melus",
+      "Amiurus melas"
+    ],
+    "abbreviations": []
+  },
+  "Anoplopoma fimbria": {
+    "status": "completed",
+    "error": "",
+    "generated_at": "2026-05-29T09:23:18+00:00",
+    "model": "deepseek-v4-flash",
+    "raw_model_output": "{ \"accepted_name\": \"Anoplopoma fimbria\", \"synonyms\": [ \"Scomber fimbria\", \"Anoplopoma pacifica\", \"Anoplopoma merlangus\" ], \"historical_names\": [ \"Sablefish\", \"Black cod\", \"Butterfish\" ], \"common_names\": [ \"sablefish\", \"black cod\", \"butterfish\", \"Alaska cod\" ], \"spelling_variants\": [], \"abbreviations\": [] }",
+    "filter_notes": [
+      "filtered_historical_name_genus_only:Sablefish",
+      "filtered_historical_name_genus_only:Butterfish",
+      "filtered_common_name_genus_only:sablefish",
+      "filtered_common_name_genus_only:butterfish"
+    ],
+    "accepted_name": "Anoplopoma fimbria",
+    "synonyms": [
+      "Scomber fimbria",
+      "Anoplopoma pacifica",
+      "Anoplopoma merlangus"
+    ],
+    "historical_names": [
+      "Black cod"
+    ],
+    "common_names": [
+      "black cod",
+      "Alaska cod"
+    ],
+    "spelling_variants": [],
+    "abbreviations": []
+  },
+  "Astatotilapia calliptera": {
+    "status": "completed",
+    "error": "",
+    "generated_at": "2026-05-29T09:41:28+00:00",
+    "model": "deepseek-v4-flash",
+    "raw_model_output": "{ \"accepted_name\": \"Astatotilapia calliptera\", \"synonyms\": [ \"Haplochromis callipterus\", \"Tilapia calliptera\", \"Paratilapia calliptera\" ], \"historical_names\": [ \"Chromis callipterus\" ], \"common_names\": [ \"Eastern happy\", \"Calliptera cichlid\", \"Eastern happy cichlid\" ], \"spelling_variants\": [ \"Astatotilapia caliptera\", \"Astatotilapia callipterus\" ], \"abbreviations\": [ \"A. calliptera\", \"H. callipterus\" ] }",
+    "filter_notes": [],
+    "accepted_name": "Astatotilapia calliptera",
+    "synonyms": [
+      "Haplochromis callipterus",
+      "Tilapia calliptera",
+      "Paratilapia calliptera"
+    ],
+    "historical_names": [
+      "Chromis callipterus"
+    ],
+    "common_names": [
+      "Eastern happy",
+      "Calliptera cichlid",
+      "Eastern happy cichlid"
+    ],
+    "spelling_variants": [
+      "Astatotilapia caliptera",
+      "Astatotilapia callipterus"
+    ],
+    "abbreviations": [
+      "A. calliptera",
+      "H. callipterus"
+    ]
+  },
+  "Astyanax mexicanus": {
+    "status": "completed",
+    "error": "",
+    "generated_at": "2026-05-29T09:23:30+00:00",
+    "model": "deepseek-v4-flash",
+    "raw_model_output": "{ \"accepted_name\": \"Astyanax mexicanus\", \"synonyms\": [ \"Tetragonopterus mexicanus\", \"Astyanax fasciatus mexicanus\" ], \"historical_names\": [ \"Tetragonopterus mexicanus\", \"Astyanax fasciatus mexicanus\" ], \"common_names\": [ \"Mexican tetra\", \"blind cave fish\", \"blind cave tetra\" ], \"spelling_variants\": [ \"Astianax mexicanus\" ], \"abbreviations\": [] }",
+    "filter_notes": [],
+    "accepted_name": "Astyanax mexicanus",
+    "synonyms": [
+      "Tetragonopterus mexicanus",
+      "Astyanax fasciatus mexicanus"
+    ],
+    "historical_names": [
+      "Tetragonopterus mexicanus",
+      "Astyanax fasciatus mexicanus"
+    ],
+    "common_names": [
+      "Mexican tetra",
+      "blind cave fish",
+      "blind cave tetra"
+    ],
+    "spelling_variants": [
+      "Astianax mexicanus"
+    ],
+    "abbreviations": []
+  },
+  "Carassius auratus": {
+    "status": "completed",
+    "error": "",
+    "generated_at": "2026-05-29T09:23:37+00:00",
+    "model": "deepseek-v4-flash",
+    "raw_model_output": "",
+    "filter_notes": [],
+    "accepted_name": "",
+    "synonyms": [],
+    "historical_names": [],
+    "common_names": [],
+    "spelling_variants": [],
+    "abbreviations": []
+  },
+  "Carassius carassius": {
+    "status": "completed",
+    "error": "",
+    "generated_at": "2026-05-29T09:23:43+00:00",
+    "model": "deepseek-v4-flash",
+    "raw_model_output": "{\"accepted_name\":\"Carassius carassius\",\"synonyms\":[\"Carassius vulgaris\",\"Carassius carassius carassius\",\"Cyprinus carassius\"],\"historical_names\":[\"Cyprinus carassius Linnaeus, 1758\"],\"common_names\":[\"crucian carp\",\"European crucian carp\",\"wild crucian carp\"],\"spelling_variants\":[\"Carassius carassius\",\"Carassius carassius crucian\"],\"abbreviations\":[\"C. carassius\"]}",
+    "filter_notes": [],
+    "accepted_name": "Carassius carassius",
+    "synonyms": [
+      "Carassius vulgaris",
+      "Carassius carassius carassius",
+      "Cyprinus carassius"
+    ],
+    "historical_names": [
+      "Cyprinus carassius Linnaeus, 1758"
+    ],
+    "common_names": [
+      "crucian carp",
+      "European crucian carp",
+      "wild crucian carp"
+    ],
+    "spelling_variants": [
+      "Carassius carassius",
+      "Carassius carassius crucian"
+    ],
+    "abbreviations": [
+      "C. carassius"
+    ]
+  },
+  "Carassius gibelio": {
+    "status": "completed",
+    "error": "",
+    "generated_at": "2026-05-29T09:23:46+00:00",
+    "model": "deepseek-v4-flash",
+    "raw_model_output": "{ \"accepted_name\": \"Carassius gibelio\", \"synonyms\": [\"Carassius auratus gibelio\"], \"historical_names\": [\"Cyprinus gibelio\"], \"common_names\": [\"Prussian carp\", \"Gibel carp\", \"Silver crucian carp\"], \"spelling_variants\": [], \"abbreviations\": [] }",
+    "filter_notes": [],
+    "accepted_name": "Carassius gibelio",
+    "synonyms": [
+      "Carassius auratus gibelio"
+    ],
+    "historical_names": [
+      "Cyprinus gibelio"
+    ],
+    "common_names": [
+      "Prussian carp",
+      "Gibel carp",
+      "Silver crucian carp"
+    ],
+    "spelling_variants": [],
+    "abbreviations": []
+  },
+  "Centropristis striata": {
+    "status": "completed",
+    "error": "",
+    "generated_at": "2026-06-12T06:54:56+00:00",
+    "model": "deepseek-v4-flash",
+    "raw_model_output": "{ \"accepted_name\": \"Centropristis striata\", \"synonyms\": [\"Perca striata\", \"Centropristis striatus\"], \"historical_names\": [], \"common_names\": [\"black sea bass\", \"sea bass\"], \"spelling_variants\": [\"Centropristes striata\"], \"abbreviations\": [\"BSB\"] }",
+    "filter_notes": [
+      "filtered_abbreviation_genus_only:BSB"
+    ],
+    "accepted_name": "Centropristis striata",
+    "synonyms": [
+      "Perca striata",
+      "Centropristis striatus"
+    ],
+    "historical_names": [],
+    "common_names": [
+      "black sea bass",
+      "sea bass"
+    ],
+    "spelling_variants": [
+      "Centropristes striata"
+    ],
+    "abbreviations": []
+  },
+  "Chaenocephalus aceratus": {
+    "status": "completed",
+    "error": "",
+    "generated_at": "2026-05-29T09:23:56+00:00",
+    "model": "deepseek-v4-flash",
+    "raw_model_output": "{ \"accepted_name\": \"Chaenocephalus aceratus\", \"synonyms\": [ \"Chaenichthys aceratus\" ], \"historical_names\": [], \"common_names\": [ \"Blackfin icefish\", \"Blackfin notothen\" ], \"spelling_variants\": [], \"abbreviations\": [] }",
+    "filter_notes": [],
+    "accepted_name": "Chaenocephalus aceratus",
+    "synonyms": [
+      "Chaenichthys aceratus"
+    ],
+    "historical_names": [],
+    "common_names": [
+      "Blackfin icefish",
+      "Blackfin notothen"
+    ],
+    "spelling_variants": [],
+    "abbreviations": []
+  },
+  "Champsocephalus esox": {
+    "status": "completed",
+    "error": "",
+    "generated_at": "2026-05-29T09:24:03+00:00",
+    "model": "deepseek-v4-flash",
+    "raw_model_output": "{ \"accepted_name\": \"Champsocephalus esox\", \"synonyms\": [], \"historical_names\": [\"Chaenichthys esox\"], \"common_names\": [\"Pike icefish\"], \"spelling_variants\": [], \"abbreviations\": [] }",
+    "filter_notes": [],
+    "accepted_name": "Champsocephalus esox",
+    "synonyms": [],
+    "historical_names": [
+      "Chaenichthys esox"
+    ],
+    "common_names": [
+      "Pike icefish"
+    ],
+    "spelling_variants": [],
+    "abbreviations": []
+  },
+  "Champsocephalus gunnari": {
+    "status": "completed",
+    "error": "",
+    "generated_at": "2026-05-29T09:24:08+00:00",
+    "model": "deepseek-v4-flash",
+    "raw_model_output": "{ \"accepted_name\": \"Champsocephalus gunnari\", \"synonyms\": [\"Chaenocephalus gunnari\"], \"historical_names\": [\"Chaenocephalus gunnari\"], \"common_names\": [\"mackerel icefish\", \"Antarctic icefish\"], \"spelling_variants\": [\"Champsocephalus gunneri\"], \"abbreviations\": [] }",
+    "filter_notes": [],
+    "accepted_name": "Champsocephalus gunnari",
+    "synonyms": [
+      "Chaenocephalus gunnari"
+    ],
+    "historical_names": [
+      "Chaenocephalus gunnari"
+    ],
+    "common_names": [
+      "mackerel icefish",
+      "Antarctic icefish"
+    ],
+    "spelling_variants": [
+      "Champsocephalus gunneri"
+    ],
+    "abbreviations": []
+  },
+  "Chanodichthys erythropterus": {
+    "status": "completed",
+    "error": "",
+    "generated_at": "2026-05-29T09:24:14+00:00",
+    "model": "deepseek-v4-flash",
+    "raw_model_output": "{ \"accepted_name\": \"Chanodichthys erythropterus\", \"synonyms\": [ \"Culter erythropterus\", \"Erythroculter erythropterus\", \"Ancherythroculter erythropterus\" ], \"historical_names\": [ \"Culter erythropterus Basilewsky, 1855\" ], \"common_names\": [ \"redfin culter\", \"predatory carp\", \"redfin skygazer\" ], \"spelling_variants\": [ \"Chanodichthys erythropterus\", \"Chanodichthys erythropterus (misspelling)\" ], \"abbreviations\": [ \"C. erythropterus\" ] }",
+    "filter_notes": [],
+    "accepted_name": "Chanodichthys erythropterus",
+    "synonyms": [
+      "Culter erythropterus",
+      "Erythroculter erythropterus",
+      "Ancherythroculter erythropterus"
+    ],
+    "historical_names": [
+      "Culter erythropterus Basilewsky, 1855"
+    ],
+    "common_names": [
+      "redfin culter",
+      "predatory carp",
+      "redfin skygazer"
+    ],
+    "spelling_variants": [
+      "Chanodichthys erythropterus",
+      "Chanodichthys erythropterus (misspelling)"
+    ],
+    "abbreviations": [
+      "C. erythropterus"
+    ]
+  },
+  "Cirrhinus molitorella": {
+    "status": "completed",
+    "error": "",
+    "generated_at": "2026-05-29T09:24:21+00:00",
+    "model": "deepseek-v4-flash",
+    "raw_model_output": "",
+    "filter_notes": [],
+    "accepted_name": "",
+    "synonyms": [],
+    "historical_names": [],
+    "common_names": [],
+    "spelling_variants": [],
+    "abbreviations": []
+  },
+  "Cirrhinus mrigala": {
+    "status": "completed",
+    "error": "",
+    "generated_at": "2026-05-29T09:24:27+00:00",
+    "model": "deepseek-v4-flash",
+    "raw_model_output": "{ \"accepted_name\": \"Cirrhinus mrigala\", \"synonyms\": [\"Cyprinus mrigala\", \"Cirrhina mrigala\"], \"historical_names\": [], \"common_names\": [\"Mrigal\", \"Mrigala\", \"White carp\", \"Indian carp\"], \"spelling_variants\": [\"mrigal\", \"mrigala\", \"Mrigal\", \"Mrigala\"], \"abbreviations\": [] }",
+    "filter_notes": [
+      "filtered_common_name_genus_only:Mrigal",
+      "filtered_common_name_genus_only:Mrigala",
+      "filtered_spelling_variant_genus_only:mrigal",
+      "filtered_spelling_variant_genus_only:mrigala"
+    ],
+    "accepted_name": "Cirrhinus mrigala",
+    "synonyms": [
+      "Cyprinus mrigala",
+      "Cirrhina mrigala"
+    ],
+    "historical_names": [],
+    "common_names": [
+      "White carp",
+      "Indian carp"
+    ],
+    "spelling_variants": [],
+    "abbreviations": []
+  },
+  "Coregonus clupeaformis": {
+    "status": "completed",
+    "error": "",
+    "generated_at": "2026-05-29T09:24:33+00:00",
+    "model": "deepseek-v4-flash",
+    "raw_model_output": "{ \"accepted_name\": \"Coregonus clupeaformis\", \"synonyms\": [], \"historical_names\": [\"Salmo clupeaformis\"], \"common_names\": [\"lake whitefish\", \"Great Lakes whitefish\", \"eastern whitefish\", \"common whitefish\"], \"spelling_variants\": [\"Coregonus clupeiformis\", \"Coregonus clupeaformis clupeaformis\"], \"abbreviations\": [] }",
+    "filter_notes": [],
+    "accepted_name": "Coregonus clupeaformis",
+    "synonyms": [],
+    "historical_names": [
+      "Salmo clupeaformis"
+    ],
+    "common_names": [
+      "lake whitefish",
+      "Great Lakes whitefish",
+      "eastern whitefish",
+      "common whitefish"
+    ],
+    "spelling_variants": [
+      "Coregonus clupeiformis",
+      "Coregonus clupeaformis clupeaformis"
+    ],
+    "abbreviations": []
+  },
+  "Coregonus suidteri": {
+    "status": "completed",
+    "error": "",
+    "generated_at": "2026-05-29T09:41:38+00:00",
+    "model": "deepseek-v4-flash",
+    "raw_model_output": "{ \"accepted_name\": \"Coregonus suidteri\", \"synonyms\": [\"Coregonus lavaretus suidteri\"], \"historical_names\": [], \"common_names\": [\"Zugerfelchen\", \"Zug whitefish\", \"Suidter's whitefish\"], \"spelling_variants\": [], \"abbreviations\": [] }",
+    "filter_notes": [
+      "filtered_common_name_genus_only:Zugerfelchen"
+    ],
+    "accepted_name": "Coregonus suidteri",
+    "synonyms": [
+      "Coregonus lavaretus suidteri"
+    ],
+    "historical_names": [],
+    "common_names": [
+      "Zug whitefish",
+      "Suidter's whitefish"
+    ],
+    "spelling_variants": [],
+    "abbreviations": []
+  },
+  "Cottoperca gobio": {
+    "status": "completed",
+    "error": "",
+    "generated_at": "2026-05-29T09:24:49+00:00",
+    "model": "deepseek-v4-flash",
+    "raw_model_output": "",
+    "filter_notes": [],
+    "accepted_name": "",
+    "synonyms": [],
+    "historical_names": [],
+    "common_names": [],
+    "spelling_variants": [],
+    "abbreviations": []
+  },
+  "Ctenopharyngodon idella": {
+    "status": "completed",
+    "error": "",
+    "generated_at": "2026-05-29T09:24:57+00:00",
+    "model": "deepseek-v4-flash",
+    "raw_model_output": "",
+    "filter_notes": [],
+    "accepted_name": "",
+    "synonyms": [],
+    "historical_names": [],
+    "common_names": [],
+    "spelling_variants": [],
+    "abbreviations": []
+  },
+  "Culter alburnus": {
+    "status": "completed",
+    "error": "",
+    "generated_at": "2026-05-29T09:25:00+00:00",
+    "model": "deepseek-v4-flash",
+    "raw_model_output": "{ \"accepted_name\": \"Culter alburnus\", \"synonyms\": [\"Culter alburnus alburnus\"], \"historical_names\": [], \"common_names\": [\"topmouth culter\", \"sharpbelly\", \"predatory carp\"], \"spelling_variants\": [], \"abbreviations\": [] }",
+    "filter_notes": [
+      "filtered_common_name_genus_only:sharpbelly"
+    ],
+    "accepted_name": "Culter alburnus",
+    "synonyms": [
+      "Culter alburnus alburnus"
+    ],
+    "historical_names": [],
+    "common_names": [
+      "topmouth culter",
+      "predatory carp"
+    ],
+    "spelling_variants": [],
+    "abbreviations": []
+  },
+  "Cyclopterus lumpus": {
+    "status": "completed",
+    "error": "",
+    "generated_at": "2026-05-29T09:25:08+00:00",
+    "model": "deepseek-v4-flash",
+    "raw_model_output": "",
+    "filter_notes": [],
+    "accepted_name": "",
+    "synonyms": [],
+    "historical_names": [],
+    "common_names": [],
+    "spelling_variants": [],
+    "abbreviations": []
+  },
+  "Cynoglossus semilaevis": {
+    "status": "completed",
+    "error": "",
+    "generated_at": "2026-05-29T09:25:15+00:00",
+    "model": "deepseek-v4-flash",
+    "raw_model_output": "",
+    "filter_notes": [],
+    "accepted_name": "",
+    "synonyms": [],
+    "historical_names": [],
+    "common_names": [],
+    "spelling_variants": [],
+    "abbreviations": []
+  },
+  "Cyprinus carpio": {
+    "status": "completed",
+    "error": "",
+    "generated_at": "2026-05-29T09:25:24+00:00",
+    "model": "deepseek-v4-flash",
+    "raw_model_output": "",
+    "filter_notes": [],
+    "accepted_name": "",
+    "synonyms": [],
+    "historical_names": [],
+    "common_names": [],
+    "spelling_variants": [],
+    "abbreviations": []
+  },
+  "Danio aesculapii": {
+    "status": "completed",
+    "error": "",
+    "generated_at": "2026-05-29T09:25:30+00:00",
+    "model": "deepseek-v4-flash",
+    "raw_model_output": "{ \"accepted_name\": \"Danio aesculapii\", \"synonyms\": [\"Brachydanio aesculapii\"], \"historical_names\": [], \"common_names\": [\"Aesculapius danio\"], \"spelling_variants\": [], \"abbreviations\": [] }",
+    "filter_notes": [],
+    "accepted_name": "Danio aesculapii",
+    "synonyms": [
+      "Brachydanio aesculapii"
+    ],
+    "historical_names": [],
+    "common_names": [
+      "Aesculapius danio"
+    ],
+    "spelling_variants": [],
+    "abbreviations": []
+  },
+  "Danio rerio": {
+    "status": "completed",
+    "error": "",
+    "generated_at": "2026-05-29T17:17:46+00:00",
+    "model": "deepseek-v4-flash",
+    "raw_model_output": "{\"accepted_name\":\"Danio rerio\",\"synonyms\":[\"Brachydanio rerio\"],\"historical_names\":[],\"common_names\":[\"zebrafish\",\"zebra fish\",\"zebra danio\"],\"spelling_variants\":[\"zebrafish\",\"zebra fish\"],\"abbreviations\":[\"ZF\"]}",
+    "filter_notes": [
+      "filtered_common_name_genus_only:zebrafish",
+      "filtered_spelling_variant_genus_only:zebrafish",
+      "filtered_abbreviation_genus_only:ZF"
+    ],
+    "accepted_name": "Danio rerio",
+    "synonyms": [
+      "Brachydanio rerio"
+    ],
+    "historical_names": [],
+    "common_names": [
+      "zebra fish",
+      "zebra danio"
+    ],
+    "spelling_variants": [
+      "zebra fish"
+    ],
+    "abbreviations": []
+  },
+  "Dicentrarchus labrax": {
+    "status": "completed",
+    "error": "",
+    "generated_at": "2026-06-12T06:55:23+00:00",
+    "model": "deepseek-v4-flash",
+    "raw_model_output": "{ \"accepted_name\": \"Dicentrarchus labrax\", \"synonyms\": [ \"Morone labrax\", \"Labrax lupus\", \"Perca labrax\", \"Centropomus lupus\", \"Labrax linnei\" ], \"historical_names\": [ \"Roccus labrax\", \"Labrax vulgaris\" ], \"common_names\": [ \"European seabass\", \"sea bass\", \"common seabass\", \"branzino\", \"loup de mer\", \"róbalo\" ], \"spelling_variants\": [], \"abbreviations\": [ \"D. labrax\" ] }",
+    "filter_notes": [
+      "filtered_common_name_genus_only:branzino",
+      "filtered_common_name_genus_only:róbalo"
+    ],
+    "accepted_name": "Dicentrarchus labrax",
+    "synonyms": [
+      "Morone labrax",
+      "Labrax lupus",
+      "Perca labrax",
+      "Centropomus lupus",
+      "Labrax linnei"
+    ],
+    "historical_names": [
+      "Roccus labrax",
+      "Labrax vulgaris"
+    ],
+    "common_names": [
+      "European seabass",
+      "sea bass",
+      "common seabass",
+      "loup de mer"
+    ],
+    "spelling_variants": [],
+    "abbreviations": [
+      "D. labrax"
+    ]
+  },
+  "Dissostichus eleginoides": {
+    "status": "completed",
+    "error": "",
+    "generated_at": "2026-05-29T09:25:48+00:00",
+    "model": "deepseek-v4-flash",
+    "raw_model_output": "",
+    "filter_notes": [],
+    "accepted_name": "",
+    "synonyms": [],
+    "historical_names": [],
+    "common_names": [],
+    "spelling_variants": [],
+    "abbreviations": []
+  },
+  "Electrophorus electricus": {
+    "status": "completed",
+    "error": "",
+    "generated_at": "2026-05-29T09:25:55+00:00",
+    "model": "deepseek-v4-flash",
+    "raw_model_output": "",
+    "filter_notes": [],
+    "accepted_name": "",
+    "synonyms": [],
+    "historical_names": [],
+    "common_names": [],
+    "spelling_variants": [],
+    "abbreviations": []
+  },
+  "Eleginops maclovinus": {
+    "status": "completed",
+    "error": "",
+    "generated_at": "2026-05-29T09:26:00+00:00",
+    "model": "deepseek-v4-flash",
+    "raw_model_output": "{ \"accepted_name\": \"Eleginops maclovinus\", \"synonyms\": [\"Notothenia maclovina\"], \"historical_names\": [\"Latella maclovina\"], \"common_names\": [\"Patagonian blenny\", \"Falkland's mullet\"], \"spelling_variants\": [\"Eleginops maclovinum\"], \"abbreviations\": [] }",
+    "filter_notes": [],
+    "accepted_name": "Eleginops maclovinus",
+    "synonyms": [
+      "Notothenia maclovina"
+    ],
+    "historical_names": [
+      "Latella maclovina"
+    ],
+    "common_names": [
+      "Patagonian blenny",
+      "Falkland's mullet"
+    ],
+    "spelling_variants": [
+      "Eleginops maclovinum"
+    ],
+    "abbreviations": []
+  },
+  "Epinephelus fuscoguttatus": {
+    "status": "completed",
+    "error": "",
+    "generated_at": "2026-05-29T09:26:08+00:00",
+    "model": "deepseek-v4-flash",
+    "raw_model_output": "",
+    "filter_notes": [],
+    "accepted_name": "",
+    "synonyms": [],
+    "historical_names": [],
+    "common_names": [],
+    "spelling_variants": [],
+    "abbreviations": []
+  },
+  "Epinephelus lanceolatus": {
+    "status": "completed",
+    "error": "",
+    "generated_at": "2026-05-29T09:26:13+00:00",
+    "model": "deepseek-v4-flash",
+    "raw_model_output": "{ \"accepted_name\": \"Epinephelus lanceolatus\", \"synonyms\": [ \"Serranus lanceolatus\", \"Promicrops lanceolatus\", \"Epinephelus lanceolatus (Bloch, 1790)\" ], \"historical_names\": [ \"Serranus lanceolatus\", \"Promicrops lanceolatus\" ], \"common_names\": [ \"giant grouper\", \"Queensland grouper\", \"brindle grouper\", \"brown-spotted grouper\" ], \"spelling_variants\": [], \"abbreviations\": [] }",
+    "filter_notes": [],
+    "accepted_name": "Epinephelus lanceolatus",
+    "synonyms": [
+      "Serranus lanceolatus",
+      "Promicrops lanceolatus",
+      "Epinephelus lanceolatus (Bloch, 1790)"
+    ],
+    "historical_names": [
+      "Serranus lanceolatus",
+      "Promicrops lanceolatus"
+    ],
+    "common_names": [
+      "giant grouper",
+      "Queensland grouper",
+      "brindle grouper",
+      "brown-spotted grouper"
+    ],
+    "spelling_variants": [],
+    "abbreviations": []
+  },
+  "Epinephelus moara": {
+    "status": "completed",
+    "error": "",
+    "generated_at": "2026-05-29T09:26:21+00:00",
+    "model": "deepseek-v4-flash",
+    "raw_model_output": "",
+    "filter_notes": [],
+    "accepted_name": "",
+    "synonyms": [],
+    "historical_names": [],
+    "common_names": [],
+    "spelling_variants": [],
+    "abbreviations": []
+  },
+  "Etheostoma cragini": {
+    "status": "completed",
+    "error": "",
+    "generated_at": "2026-05-29T09:26:27+00:00",
+    "model": "deepseek-v4-flash",
+    "raw_model_output": "{\"accepted_name\":\"Etheostoma cragini\",\"synonyms\":[],\"historical_names\":[],\"common_names\":[\"Arkansas darter\"],\"spelling_variants\":[\"Etheostoma craginii\"],\"abbreviations\":[]}",
+    "filter_notes": [],
+    "accepted_name": "Etheostoma cragini",
+    "synonyms": [],
+    "historical_names": [],
+    "common_names": [
+      "Arkansas darter"
+    ],
+    "spelling_variants": [
+      "Etheostoma craginii"
+    ],
+    "abbreviations": []
+  },
+  "Etheostoma spectabile": {
+    "status": "completed",
+    "error": "",
+    "generated_at": "2026-05-29T09:26:34+00:00",
+    "model": "deepseek-v4-flash",
+    "raw_model_output": "",
+    "filter_notes": [],
+    "accepted_name": "",
+    "synonyms": [],
+    "historical_names": [],
+    "common_names": [],
+    "spelling_variants": [],
+    "abbreviations": []
+  },
+  "Fundulus heteroclitus": {
+    "status": "completed",
+    "error": "",
+    "generated_at": "2026-05-29T09:26:39+00:00",
+    "model": "deepseek-v4-flash",
+    "raw_model_output": "{ \"accepted_name\": \"Fundulus heteroclitus\", \"synonyms\": [\"Fundulus heteroclitus heteroclitus\", \"Fundulus macrolepidotus\", \"Cobitis heteroclita\"], \"historical_names\": [\"Cobitis heteroclita\", \"Fundulus macrolepidotus\"], \"common_names\": [\"mummichog\", \"Atlantic killifish\", \"mud minnow\", \"saltwater minnow\"], \"spelling_variants\": [\"heteroclita\"], \"abbreviations\": [] }",
+    "filter_notes": [
+      "filtered_common_name_genus_only:mummichog",
+      "filtered_spelling_variant_genus_only:heteroclita"
+    ],
+    "accepted_name": "Fundulus heteroclitus",
+    "synonyms": [
+      "Fundulus heteroclitus heteroclitus",
+      "Fundulus macrolepidotus",
+      "Cobitis heteroclita"
+    ],
+    "historical_names": [
+      "Cobitis heteroclita",
+      "Fundulus macrolepidotus"
+    ],
+    "common_names": [
+      "Atlantic killifish",
+      "mud minnow",
+      "saltwater minnow"
+    ],
+    "spelling_variants": [],
+    "abbreviations": []
+  },
+  "Gadus morhua": {
+    "status": "completed",
+    "error": "",
+    "generated_at": "2026-05-29T09:26:46+00:00",
+    "model": "deepseek-v4-flash",
+    "raw_model_output": "",
+    "filter_notes": [],
+    "accepted_name": "",
+    "synonyms": [],
+    "historical_names": [],
+    "common_names": [],
+    "spelling_variants": [],
+    "abbreviations": []
+  },
+  "Gasterosteus aculeatus": {
+    "status": "completed",
+    "error": "",
+    "generated_at": "2026-05-29T09:26:53+00:00",
+    "model": "deepseek-v4-flash",
+    "raw_model_output": "",
+    "filter_notes": [],
+    "accepted_name": "",
+    "synonyms": [],
+    "historical_names": [],
+    "common_names": [],
+    "spelling_variants": [],
+    "abbreviations": []
+  },
+  "Haplochromis burtoni": {
+    "status": "completed",
+    "error": "",
+    "generated_at": "2026-05-29T09:41:44+00:00",
+    "model": "deepseek-v4-flash",
+    "raw_model_output": "{ \"accepted_name\": \"Haplochromis burtoni\", \"synonyms\": [\"Astatotilapia burtoni\", \"Chromis burtoni\", \"Paratilapia burtoni\"], \"historical_names\": [\"Chromis burtoni\", \"Paratilapia burtoni\"], \"common_names\": [\"Burton's haplochromine\", \"Burton's mouthbrooder\", \"Burton's cichlid\"], \"spelling_variants\": [], \"abbreviations\": [\"H. burtoni\"] }",
+    "filter_notes": [],
+    "accepted_name": "Haplochromis burtoni",
+    "synonyms": [
+      "Astatotilapia burtoni",
+      "Chromis burtoni",
+      "Paratilapia burtoni"
+    ],
+    "historical_names": [
+      "Chromis burtoni",
+      "Paratilapia burtoni"
+    ],
+    "common_names": [
+      "Burton's haplochromine",
+      "Burton's mouthbrooder",
+      "Burton's cichlid"
+    ],
+    "spelling_variants": [],
+    "abbreviations": [
+      "H. burtoni"
+    ]
+  },
+  "Ictalurus punctatus": {
+    "status": "completed",
+    "error": "",
+    "generated_at": "2026-05-29T09:27:07+00:00",
+    "model": "deepseek-v4-flash",
+    "raw_model_output": "",
+    "filter_notes": [],
+    "accepted_name": "",
+    "synonyms": [],
+    "historical_names": [],
+    "common_names": [],
+    "spelling_variants": [],
+    "abbreviations": []
+  },
+  "Labeo rohita": {
+    "status": "completed",
+    "error": "",
+    "generated_at": "2026-06-12T06:57:59+00:00",
+    "model": "deepseek-v4-flash",
+    "raw_model_output": "{ \"accepted_name\": \"Labeo rohita\", \"synonyms\": [\"Rohita rohita\", \"Cyprinus rohita\"], \"historical_names\": [\"Rohita buchanani\"], \"common_names\": [\"rohu\", \"roho labeo\", \"Indian carp\", \"rui\"], \"spelling_variants\": [\"Labeo rohita\", \"Labeo rohita (Hamilton, 1822)\"], \"abbreviations\": [] }",
+    "filter_notes": [
+      "filtered_common_name_genus_only:rohu",
+      "filtered_common_name_genus_only:rui"
+    ],
+    "accepted_name": "Labeo rohita",
+    "synonyms": [
+      "Rohita rohita",
+      "Cyprinus rohita"
+    ],
+    "historical_names": [
+      "Rohita buchanani"
+    ],
+    "common_names": [
+      "roho labeo",
+      "Indian carp"
+    ],
+    "spelling_variants": [
+      "Labeo rohita",
+      "Labeo rohita (Hamilton, 1822)"
+    ],
+    "abbreviations": []
+  },
+  "Larimichthys crocea": {
+    "status": "completed",
+    "error": "",
+    "generated_at": "2026-05-29T09:27:18+00:00",
+    "model": "deepseek-v4-flash",
+    "raw_model_output": "{ \"accepted_name\": \"Larimichthys crocea\", \"synonyms\": [\"Pseudosciaena crocea\"], \"historical_names\": [\"Sciaena crocea\", \"Johnius croceus\"], \"common_names\": [\"large yellow croaker\", \"yellow croaker\", \"Chinese croaker\"], \"spelling_variants\": [\"Larimichthys croceus\"], \"abbreviations\": [] }",
+    "filter_notes": [],
+    "accepted_name": "Larimichthys crocea",
+    "synonyms": [
+      "Pseudosciaena crocea"
+    ],
+    "historical_names": [
+      "Sciaena crocea",
+      "Johnius croceus"
+    ],
+    "common_names": [
+      "large yellow croaker",
+      "yellow croaker",
+      "Chinese croaker"
+    ],
+    "spelling_variants": [
+      "Larimichthys croceus"
+    ],
+    "abbreviations": []
+  },
+  "Lates calcarifer": {
+    "status": "completed",
+    "error": "",
+    "generated_at": "2026-05-29T09:27:24+00:00",
+    "model": "deepseek-v4-flash",
+    "raw_model_output": "{ \"accepted_name\": \"Lates calcarifer\", \"synonyms\": [ \"Holocentrus calcarifer\", \"Coius vacti\", \"Lates darwinensis\", \"Pseudolates calcarifer\" ], \"historical_names\": [ \"Holocentrus calcarifer (Bloch, 1790)\", \"Coius vacti (Hamilton, 1822)\" ], \"common_names\": [ \"Barramundi\", \"Asian seabass\", \"Giant perch\", \"Silver barramundi\", \"Behara\" ], \"spelling_variants\": [ \"Lates calcifer\", \"Lates calcarfier\" ], \"abbreviations\": [] }",
+    "filter_notes": [
+      "filtered_common_name_genus_only:Barramundi",
+      "filtered_common_name_genus_only:Behara"
+    ],
+    "accepted_name": "Lates calcarifer",
+    "synonyms": [
+      "Holocentrus calcarifer",
+      "Coius vacti",
+      "Lates darwinensis",
+      "Pseudolates calcarifer"
+    ],
+    "historical_names": [
+      "Holocentrus calcarifer (Bloch, 1790)",
+      "Coius vacti (Hamilton, 1822)"
+    ],
+    "common_names": [
+      "Asian seabass",
+      "Giant perch",
+      "Silver barramundi"
+    ],
+    "spelling_variants": [
+      "Lates calcifer",
+      "Lates calcarfier"
+    ],
+    "abbreviations": []
+  },
+  "Lepisosteus oculatus": {
+    "status": "completed",
+    "error": "",
+    "generated_at": "2026-05-29T09:27:29+00:00",
+    "model": "deepseek-v4-flash",
+    "raw_model_output": "{ \"accepted_name\": \"Lepisosteus oculatus\", \"synonyms\": [\"Cylindrosteus oculatus\", \"Lepisosteus productus\"], \"historical_names\": [], \"common_names\": [\"spotted gar\"], \"spelling_variants\": [], \"abbreviations\": [\"L. oculatus\"] }",
+    "filter_notes": [],
+    "accepted_name": "Lepisosteus oculatus",
+    "synonyms": [
+      "Cylindrosteus oculatus",
+      "Lepisosteus productus"
+    ],
+    "historical_names": [],
+    "common_names": [
+      "spotted gar"
+    ],
+    "spelling_variants": [],
+    "abbreviations": [
+      "L. oculatus"
+    ]
+  },
+  "Leuciscus waleckii": {
+    "status": "completed",
+    "error": "",
+    "generated_at": "2026-06-12T06:57:13+00:00",
+    "model": "deepseek-v4-flash",
+    "raw_model_output": "{ \"accepted_name\": \"Leuciscus waleckii\", \"synonyms\": [\"Idus waleckii\"], \"historical_names\": [\"Cyprinus waleckii\"], \"common_names\": [\"Amur ide\", \"Amur dace\"], \"spelling_variants\": [\"Leuciscus walecky\", \"Leuciscus walecki\", \"Leuciscus waleckii\"], \"abbreviations\": [] }",
+    "filter_notes": [],
+    "accepted_name": "Leuciscus waleckii",
+    "synonyms": [
+      "Idus waleckii"
+    ],
+    "historical_names": [
+      "Cyprinus waleckii"
+    ],
+    "common_names": [
+      "Amur ide",
+      "Amur dace"
+    ],
+    "spelling_variants": [
+      "Leuciscus walecky",
+      "Leuciscus walecki",
+      "Leuciscus waleckii"
+    ],
+    "abbreviations": []
+  },
+  "Maylandia zebra": {
+    "status": "completed",
+    "error": "",
+    "generated_at": "2026-05-29T09:27:36+00:00",
+    "model": "deepseek-v4-flash",
+    "raw_model_output": "{ \"accepted_name\": \"Maylandia zebra\", \"synonyms\": [\"Metriaclima zebra\", \"Pseudotropheus zebra\"], \"historical_names\": [\"Pseudotropheus zebra\"], \"common_names\": [\"zebra mbuna\", \"zebra cichlid\"], \"spelling_variants\": [], \"abbreviations\": [] }",
+    "filter_notes": [],
+    "accepted_name": "Maylandia zebra",
+    "synonyms": [
+      "Metriaclima zebra",
+      "Pseudotropheus zebra"
+    ],
+    "historical_names": [
+      "Pseudotropheus zebra"
+    ],
+    "common_names": [
+      "zebra mbuna",
+      "zebra cichlid"
+    ],
+    "spelling_variants": [],
+    "abbreviations": []
+  },
+  "Megalobrama amblycephala": {
+    "status": "completed",
+    "error": "",
+    "generated_at": "2026-05-29T09:27:43+00:00",
+    "model": "deepseek-v4-flash",
+    "raw_model_output": "",
+    "filter_notes": [],
+    "accepted_name": "",
+    "synonyms": [],
+    "historical_names": [],
+    "common_names": [],
+    "spelling_variants": [],
+    "abbreviations": []
+  },
+  "Misgurnus anguillicaudatus": {
+    "status": "completed",
+    "error": "",
+    "generated_at": "2026-05-29T09:27:49+00:00",
+    "model": "deepseek-v4-flash",
+    "raw_model_output": "{ \"accepted_name\": \"Misgurnus anguillicaudatus\", \"synonyms\": [ \"Misgurnus crossochilus\", \"Misgurnus fossilis anguillicaudatus\", \"Misgurnus lividus\", \"Misgurnus mohoity\", \"Misgurnus punctatus\", \"Ussuria leptocephala\" ], \"historical_names\": [ \"Cobitis anguillicaudata\", \"Cobitis fossilis anguillicaudatus\" ], \"common_names\": [ \"Asian weather loach\", \"Chinese weather loach\", \"Dojo loach\", \"Japanese weather loach\", \"Pond loach\", \"Weatherfish\", \"Oriental weatherfish\", \"Amur weatherfish\", \"Siberian weatherfish\" ], \"spelling_variants\": [ \"Misgurnus anguilicaudatus\", \"Misgurnus anguillicaudata\", \"Misgurnus anguillicaudatus\", \"Misgurnus anguillicaudatus (Cantor, 1842)\", \"Misgurnus anguillicaudatus Cantor, 1842\" ], \"abbreviations\": [] }",
+    "filter_notes": [
+      "filtered_common_name_genus_only:Weatherfish"
+    ],
+    "accepted_name": "Misgurnus anguillicaudatus",
+    "synonyms": [
+      "Misgurnus crossochilus",
+      "Misgurnus fossilis anguillicaudatus",
+      "Misgurnus lividus",
+      "Misgurnus mohoity",
+      "Misgurnus punctatus",
+      "Ussuria leptocephala"
+    ],
+    "historical_names": [
+      "Cobitis anguillicaudata",
+      "Cobitis fossilis anguillicaudatus"
+    ],
+    "common_names": [
+      "Asian weather loach",
+      "Chinese weather loach",
+      "Dojo loach",
+      "Japanese weather loach",
+      "Pond loach",
+      "Oriental weatherfish",
+      "Amur weatherfish",
+      "Siberian weatherfish"
+    ],
+    "spelling_variants": [
+      "Misgurnus anguilicaudatus",
+      "Misgurnus anguillicaudata",
+      "Misgurnus anguillicaudatus",
+      "Misgurnus anguillicaudatus (Cantor, 1842)",
+      "Misgurnus anguillicaudatus Cantor, 1842"
+    ],
+    "abbreviations": []
+  },
+  "Myxocyprinus asiaticus": {
+    "status": "completed",
+    "error": "",
+    "generated_at": "2026-05-29T09:27:53+00:00",
+    "model": "deepseek-v4-flash",
+    "raw_model_output": "{ \"accepted_name\": \"Myxocyprinus asiaticus\", \"synonyms\": [\"Catostomus asiaticus\"], \"historical_names\": [\"Myxocyprinus asiaticus (Bleeker, 1864)\"], \"common_names\": [\"Chinese high-fin banded shark\", \"Chinese sucker\", \"Chinese high-finned banded shark\"], \"spelling_variants\": [\"Myxocyprinus asiaticus\", \"Myxocyprinus asiaticus\"], \"abbreviations\": [] }",
+    "filter_notes": [],
+    "accepted_name": "Myxocyprinus asiaticus",
+    "synonyms": [
+      "Catostomus asiaticus"
+    ],
+    "historical_names": [
+      "Myxocyprinus asiaticus (Bleeker, 1864)"
+    ],
+    "common_names": [
+      "Chinese high-fin banded shark",
+      "Chinese sucker",
+      "Chinese high-finned banded shark"
+    ],
+    "spelling_variants": [
+      "Myxocyprinus asiaticus"
+    ],
+    "abbreviations": []
+  },
+  "Nothobranchius furzeri": {
+    "status": "completed",
+    "error": "",
+    "generated_at": "2026-05-29T09:28:00+00:00",
+    "model": "deepseek-v4-flash",
+    "raw_model_output": "{\"accepted_name\":\"Nothobranchius furzeri\",\"synonyms\":[],\"historical_names\":[],\"common_names\":[\"turquoise killifish\",\"Furzer's killifish\"],\"spelling_variants\":[],\"abbreviations\":[\"N. furzeri\",\"furzeri\"]}",
+    "filter_notes": [
+      "filtered_abbreviation_genus_only:furzeri"
+    ],
+    "accepted_name": "Nothobranchius furzeri",
+    "synonyms": [],
+    "historical_names": [],
+    "common_names": [
+      "turquoise killifish",
+      "Furzer's killifish"
+    ],
+    "spelling_variants": [],
+    "abbreviations": [
+      "N. furzeri"
+    ]
+  },
+  "Oncorhynchus gorbuscha": {
+    "status": "completed",
+    "error": "",
+    "generated_at": "2026-05-29T09:41:55+00:00",
+    "model": "deepseek-v4-flash",
+    "raw_model_output": "{\"accepted_name\":\"Oncorhynchus gorbuscha\",\"synonyms\":[\"Salmo gorbuscha\"],\"historical_names\":[],\"common_names\":[\"pink salmon\",\"humpback salmon\"],\"spelling_variants\":[\"Oncorhynchus gorbusha\"],\"abbreviations\":[\"PKS\"]}",
+    "filter_notes": [
+      "filtered_abbreviation_genus_only:PKS"
+    ],
+    "accepted_name": "Oncorhynchus gorbuscha",
+    "synonyms": [
+      "Salmo gorbuscha"
+    ],
+    "historical_names": [],
+    "common_names": [
+      "pink salmon",
+      "humpback salmon"
+    ],
+    "spelling_variants": [
+      "Oncorhynchus gorbusha"
+    ],
+    "abbreviations": []
+  },
+  "Oncorhynchus keta": {
+    "status": "completed",
+    "error": "",
+    "generated_at": "2026-05-29T09:28:14+00:00",
+    "model": "deepseek-v4-flash",
+    "raw_model_output": "",
+    "filter_notes": [],
+    "accepted_name": "",
+    "synonyms": [],
+    "historical_names": [],
+    "common_names": [],
+    "spelling_variants": [],
+    "abbreviations": []
+  },
+  "Oncorhynchus kisutch": {
+    "status": "completed",
+    "error": "",
+    "generated_at": "2026-05-29T09:28:21+00:00",
+    "model": "deepseek-v4-flash",
+    "raw_model_output": "",
+    "filter_notes": [],
+    "accepted_name": "",
+    "synonyms": [],
+    "historical_names": [],
+    "common_names": [],
+    "spelling_variants": [],
+    "abbreviations": []
+  },
+  "Oncorhynchus masou": {
+    "status": "completed",
+    "error": "",
+    "generated_at": "2026-05-29T09:28:28+00:00",
+    "model": "deepseek-v4-flash",
+    "raw_model_output": "{ \"accepted_name\": \"Oncorhynchus masou\", \"synonyms\": [ \"Salmo masou\", \"Oncorhynchus masou masou\", \"Oncorhynchus masou ishikawae\" ], \"historical_names\": [ \"Salmo masou\", \"Oncorhynchus masou masou\" ], \"common_names\": [ \"masu salmon\", \"cherry salmon\", \"Japanese salmon\", \"seema\" ], \"spelling_variants\": [ \"Oncorhynchus masu\" ], \"abbreviations\": [] }",
+    "filter_notes": [
+      "filtered_common_name_genus_only:seema"
+    ],
+    "accepted_name": "Oncorhynchus masou",
+    "synonyms": [
+      "Salmo masou",
+      "Oncorhynchus masou masou",
+      "Oncorhynchus masou ishikawae"
+    ],
+    "historical_names": [
+      "Salmo masou",
+      "Oncorhynchus masou masou"
+    ],
+    "common_names": [
+      "masu salmon",
+      "cherry salmon",
+      "Japanese salmon"
+    ],
+    "spelling_variants": [
+      "Oncorhynchus masu"
+    ],
+    "abbreviations": []
+  },
+  "Oncorhynchus mykiss": {
+    "status": "completed",
+    "error": "",
+    "generated_at": "2026-05-29T09:42:06+00:00",
+    "model": "deepseek-v4-flash",
+    "raw_model_output": "{ \"accepted_name\": \"Oncorhynchus mykiss\", \"synonyms\": [ \"Salmo mykiss\", \"Salmo gairdneri\", \"Parasalmo mykiss\" ], \"historical_names\": [ \"Salmo irideus\", \"Salmo gairdneri irideus\" ], \"common_names\": [ \"rainbow trout\", \"steelhead trout\", \"steelhead\", \"redband trout\" ], \"spelling_variants\": [ \"Oncorhynchus mykis\", \"Oncorhynchus mykiss (variant)\" ], \"abbreviations\": [ \"O. mykiss\", \"OM\" ] }",
+    "filter_notes": [
+      "filtered_common_name_genus_only:steelhead",
+      "filtered_abbreviation_genus_only:OM"
+    ],
+    "accepted_name": "Oncorhynchus mykiss",
+    "synonyms": [
+      "Salmo mykiss",
+      "Salmo gairdneri",
+      "Parasalmo mykiss"
+    ],
+    "historical_names": [
+      "Salmo irideus",
+      "Salmo gairdneri irideus"
+    ],
+    "common_names": [
+      "rainbow trout",
+      "steelhead trout",
+      "redband trout"
+    ],
+    "spelling_variants": [
+      "Oncorhynchus mykis",
+      "Oncorhynchus mykiss (variant)"
+    ],
+    "abbreviations": [
+      "O. mykiss"
+    ]
+  },
+  "Oncorhynchus nerka": {
+    "status": "completed",
+    "error": "",
+    "generated_at": "2026-05-29T09:42:11+00:00",
+    "model": "deepseek-v4-flash",
+    "raw_model_output": "{\"accepted_name\":\"Oncorhynchus nerka\",\"synonyms\":[\"Salmo nerka\"],\"historical_names\":[\"Salmo nerka\"],\"common_names\":[\"sockeye salmon\",\"red salmon\",\"blueback salmon\"],\"spelling_variants\":[],\"abbreviations\":[]}",
+    "filter_notes": [],
+    "accepted_name": "Oncorhynchus nerka",
+    "synonyms": [
+      "Salmo nerka"
+    ],
+    "historical_names": [
+      "Salmo nerka"
+    ],
+    "common_names": [
+      "sockeye salmon",
+      "red salmon",
+      "blueback salmon"
+    ],
+    "spelling_variants": [],
+    "abbreviations": []
+  },
+  "Oncorhynchus tshawytscha": {
+    "status": "completed",
+    "error": "",
+    "generated_at": "2026-05-29T09:42:22+00:00",
+    "model": "deepseek-v4-flash",
+    "raw_model_output": "{ \"accepted_name\": \"Oncorhynchus tshawytscha\", \"synonyms\": [ \"Salmo tshawytscha\", \"Oncorhynchus quinnat\", \"Salmo quinnat\", \"Oncorhynchus tschawytscha\" ], \"historical_names\": [ \"Salmo tshawytscha\", \"Salmo quinnat\", \"Oncorhynchus quinnat\" ], \"common_names\": [ \"Chinook salmon\", \"king salmon\", \"spring salmon\", \"tyee salmon\", \"blackmouth salmon\" ], \"spelling_variants\": [ \"tshawytscha\", \"tschawytscha\" ], \"abbreviations\": [ \"CHN\" ] }",
+    "filter_notes": [
+      "filtered_spelling_variant_genus_only:tshawytscha",
+      "filtered_spelling_variant_genus_only:tschawytscha",
+      "filtered_abbreviation_genus_only:CHN"
+    ],
+    "accepted_name": "Oncorhynchus tshawytscha",
+    "synonyms": [
+      "Salmo tshawytscha",
+      "Oncorhynchus quinnat",
+      "Salmo quinnat",
+      "Oncorhynchus tschawytscha"
+    ],
+    "historical_names": [
+      "Salmo tshawytscha",
+      "Salmo quinnat",
+      "Oncorhynchus quinnat"
+    ],
+    "common_names": [
+      "Chinook salmon",
+      "king salmon",
+      "spring salmon",
+      "tyee salmon",
+      "blackmouth salmon"
+    ],
+    "spelling_variants": [],
+    "abbreviations": []
+  },
+  "Onychostoma macrolepis": {
+    "status": "completed",
+    "error": "",
+    "generated_at": "2026-05-29T09:42:35+00:00",
+    "model": "deepseek-v4-flash",
+    "raw_model_output": "{ \"accepted_name\": \"Onychostoma macrolepis\", \"synonyms\": [\"Barbus macrolepis\"], \"historical_names\": [\"Scaphesthes macrolepis\", \"Varicorhinus macrolepis\"], \"common_names\": [\"big-scaled barb\", \"Chinese barb\", \"large-scale barb\"], \"spelling_variants\": [], \"abbreviations\": [] }",
+    "filter_notes": [],
+    "accepted_name": "Onychostoma macrolepis",
+    "synonyms": [
+      "Barbus macrolepis"
+    ],
+    "historical_names": [
+      "Scaphesthes macrolepis",
+      "Varicorhinus macrolepis"
+    ],
+    "common_names": [
+      "big-scaled barb",
+      "Chinese barb",
+      "large-scale barb"
+    ],
+    "spelling_variants": [],
+    "abbreviations": []
+  },
+  "Oryzias latipes": {
+    "status": "completed",
+    "error": "",
+    "generated_at": "2026-05-29T09:42:40+00:00",
+    "model": "deepseek-v4-flash",
+    "raw_model_output": "{ \"accepted_name\": \"Oryzias latipes\", \"synonyms\": [\"Aplocheilus latipes\", \"Oryzias latipes (Temminck & Schlegel, 1846)\"], \"historical_names\": [\"Poecilia latipes\", \"Oryzias latipes var. latipes\"], \"common_names\": [\"Japanese medaka\", \"ricefish\", \"medaka\", \"Japanese rice fish\"], \"spelling_variants\": [\"Oryzias latipes\", \"Oryzias latipis\", \"Oryzias latipesus\"], \"abbreviations\": [\"O. latipes\", \"medaka\"] }",
+    "filter_notes": [
+      "filtered_common_name_genus_only:ricefish",
+      "filtered_common_name_genus_only:medaka",
+      "filtered_abbreviation_genus_only:medaka"
+    ],
+    "accepted_name": "Oryzias latipes",
+    "synonyms": [
+      "Aplocheilus latipes",
+      "Oryzias latipes (Temminck & Schlegel, 1846)"
+    ],
+    "historical_names": [
+      "Poecilia latipes",
+      "Oryzias latipes var. latipes"
+    ],
+    "common_names": [
+      "Japanese medaka",
+      "Japanese rice fish"
+    ],
+    "spelling_variants": [
+      "Oryzias latipes",
+      "Oryzias latipis",
+      "Oryzias latipesus"
+    ],
+    "abbreviations": [
+      "O. latipes"
+    ]
+  },
+  "Oryzias melastigma": {
+    "status": "completed",
+    "error": "",
+    "generated_at": "2026-06-12T06:57:37+00:00",
+    "model": "deepseek-v4-flash",
+    "raw_model_output": "{ \"accepted_name\": \"Oryzias melastigma\", \"synonyms\": [ \"Aplocheilus melastigma\", \"Panchax melastigma\", \"Haplochilus melastigma\" ], \"historical_names\": [ \"Aplocheilus melastigma\", \"Panchax melastigma\" ], \"common_names\": [ \"Indian medaka\", \"marine medaka\", \"estuarine medaka\" ], \"spelling_variants\": [], \"abbreviations\": [] }",
+    "filter_notes": [],
+    "accepted_name": "Oryzias melastigma",
+    "synonyms": [
+      "Aplocheilus melastigma",
+      "Panchax melastigma",
+      "Haplochilus melastigma"
+    ],
+    "historical_names": [
+      "Aplocheilus melastigma",
+      "Panchax melastigma"
+    ],
+    "common_names": [
+      "Indian medaka",
+      "marine medaka",
+      "estuarine medaka"
+    ],
+    "spelling_variants": [],
+    "abbreviations": []
+  },
+  "Pagothenia borchgrevinki": {
+    "status": "completed",
+    "error": "",
+    "generated_at": "2026-05-29T09:43:02+00:00",
+    "model": "deepseek-v4-flash",
+    "raw_model_output": "{ \"accepted_name\": \"Pagothenia borchgrevinki\", \"synonyms\": [\"Trematomus borchgrevinki\"], \"historical_names\": [\"Trematomus borchgrevinki\"], \"common_names\": [\"bald notothen\", \"Borchgrevink's notothen\"], \"spelling_variants\": [\"Pagothenia borchgrevinkii\", \"Pagothenia borchgrevinkei\"], \"abbreviations\": [] }",
+    "filter_notes": [],
+    "accepted_name": "Pagothenia borchgrevinki",
+    "synonyms": [
+      "Trematomus borchgrevinki"
+    ],
+    "historical_names": [
+      "Trematomus borchgrevinki"
+    ],
+    "common_names": [
+      "bald notothen",
+      "Borchgrevink's notothen"
+    ],
+    "spelling_variants": [
+      "Pagothenia borchgrevinkii",
+      "Pagothenia borchgrevinkei"
+    ],
+    "abbreviations": []
+  },
+  "Perca flavescens": {
+    "status": "completed",
+    "error": "",
+    "generated_at": "2026-05-29T09:43:07+00:00",
+    "model": "deepseek-v4-flash",
+    "raw_model_output": "{ \"accepted_name\": \"Perca flavescens\", \"synonyms\": [\"Perca americana\", \"Perca fluviatilis flavescens\"], \"historical_names\": [], \"common_names\": [\"yellow perch\", \"American perch\", \"lake perch\"], \"spelling_variants\": [], \"abbreviations\": [\"YP\"] }",
+    "filter_notes": [
+      "filtered_abbreviation_genus_only:YP"
+    ],
+    "accepted_name": "Perca flavescens",
+    "synonyms": [
+      "Perca americana",
+      "Perca fluviatilis flavescens"
+    ],
+    "historical_names": [],
+    "common_names": [
+      "yellow perch",
+      "American perch",
+      "lake perch"
+    ],
+    "spelling_variants": [],
+    "abbreviations": []
+  },
+  "Perca fluviatilis": {
+    "status": "completed",
+    "error": "",
+    "generated_at": "2026-05-29T09:43:11+00:00",
+    "model": "deepseek-v4-flash",
+    "raw_model_output": "{ \"accepted_name\": \"Perca fluviatilis\", \"synonyms\": [\"Perca fluviatilis fluviatilis\", \"Perca vulgaris\", \"Perca fluviatilis aralensis\", \"Perca fluviatilis kamensis\"], \"historical_names\": [\"Perca fluviatilis f. vulgaris\", \"Perca fluviatilis typus\"], \"common_names\": [\"European perch\", \"perch\", \"redfin perch\", \"English perch\", \"Eurasian perch\", \"common perch\"], \"spelling_variants\": [\"Perca fluviatilus\", \"Perca fluviatils\", \"Perca fluviatili\"], \"abbreviations\": [] }",
+    "filter_notes": [
+      "filtered_common_name_genus_only:perch"
+    ],
+    "accepted_name": "Perca fluviatilis",
+    "synonyms": [
+      "Perca fluviatilis fluviatilis",
+      "Perca vulgaris",
+      "Perca fluviatilis aralensis",
+      "Perca fluviatilis kamensis"
+    ],
+    "historical_names": [
+      "Perca fluviatilis f. vulgaris",
+      "Perca fluviatilis typus"
+    ],
+    "common_names": [
+      "European perch",
+      "redfin perch",
+      "English perch",
+      "Eurasian perch",
+      "common perch"
+    ],
+    "spelling_variants": [
+      "Perca fluviatilus",
+      "Perca fluviatils",
+      "Perca fluviatili"
+    ],
+    "abbreviations": []
+  },
+  "Petromyzon marinus": {
+    "status": "completed",
+    "error": "",
+    "generated_at": "2026-05-29T09:43:17+00:00",
+    "model": "deepseek-v4-flash",
+    "raw_model_output": "{\"accepted_name\":\"Petromyzon marinus\",\"synonyms\":[],\"historical_names\":[\"Lampetra marinus\"],\"common_names\":[\"sea lamprey\",\"great sea lamprey\"],\"spelling_variants\":[],\"abbreviations\":[]}",
+    "filter_notes": [],
+    "accepted_name": "Petromyzon marinus",
+    "synonyms": [],
+    "historical_names": [
+      "Lampetra marinus"
+    ],
+    "common_names": [
+      "sea lamprey",
+      "great sea lamprey"
+    ],
+    "spelling_variants": [],
+    "abbreviations": []
+  },
+  "Phoxinus phoxinus": {
+    "status": "completed",
+    "error": "",
+    "generated_at": "2026-05-29T09:43:22+00:00",
+    "model": "deepseek-v4-flash",
+    "raw_model_output": "{ \"accepted_name\": \"Phoxinus phoxinus\", \"synonyms\": [ \"Phoxinus laevis\", \"Phoxinus phoxinus phoxinus\", \"Phoxinus phoxinus phoxinus\" ], \"historical_names\": [ \"Leuciscus phoxinus\", \"Cyprinus phoxinus\" ], \"common_names\": [ \"Eurasian minnow\", \"common minnow\", \"European minnow\", \"minnow\" ], \"spelling_variants\": [], \"abbreviations\": [ \"P. phoxinus\" ] }",
+    "filter_notes": [
+      "filtered_common_name_genus_only:minnow"
+    ],
+    "accepted_name": "Phoxinus phoxinus",
+    "synonyms": [
+      "Phoxinus laevis",
+      "Phoxinus phoxinus phoxinus"
+    ],
+    "historical_names": [
+      "Leuciscus phoxinus",
+      "Cyprinus phoxinus"
+    ],
+    "common_names": [
+      "Eurasian minnow",
+      "common minnow",
+      "European minnow"
+    ],
+    "spelling_variants": [],
+    "abbreviations": [
+      "P. phoxinus"
+    ]
+  },
+  "Plectropomus leopardus": {
+    "status": "completed",
+    "error": "",
+    "generated_at": "2026-05-29T09:43:27+00:00",
+    "model": "deepseek-v4-flash",
+    "raw_model_output": "{ \"accepted_name\": \"Plectropomus leopardus\", \"synonyms\": [ \"Plectropoma leopardus\", \"Bodianus leopardus\", \"Labrus leopardus\", \"Plectropomus maculatum\" ], \"historical_names\": [ \"Plectropoma leopardus\" ], \"common_names\": [ \"leopard coral grouper\", \"leopard trout\", \"common coral trout\", \"leopard coral trout\", \"coral trout\" ], \"spelling_variants\": [ \"Plectropomus leopardis\", \"Plectropomus leopordus\", \"Plectropomus lepardus\" ], \"abbreviations\": [] }",
+    "filter_notes": [],
+    "accepted_name": "Plectropomus leopardus",
+    "synonyms": [
+      "Plectropoma leopardus",
+      "Bodianus leopardus",
+      "Labrus leopardus",
+      "Plectropomus maculatum"
+    ],
+    "historical_names": [
+      "Plectropoma leopardus"
+    ],
+    "common_names": [
+      "leopard coral grouper",
+      "leopard trout",
+      "common coral trout",
+      "leopard coral trout",
+      "coral trout"
+    ],
+    "spelling_variants": [
+      "Plectropomus leopardis",
+      "Plectropomus leopordus",
+      "Plectropomus lepardus"
+    ],
+    "abbreviations": []
+  },
+  "Poecilia mexicana": {
+    "status": "completed",
+    "error": "",
+    "generated_at": "2026-06-12T08:23:07+00:00",
+    "model": "deepseek-v4-flash",
+    "raw_model_output": "{ \"accepted_name\": \"Poecilia mexicana\", \"synonyms\": [ \"Limia mexicana\", \"Mollienesia mexicana\", \"Poecilia sphenops mexicana\" ], \"historical_names\": [ \"Poecilia mexicana mexicana\" ], \"common_names\": [ \"Shortfin Molly\", \"Mexican Molly\", \"Atlantic Molly\" ], \"spelling_variants\": [], \"abbreviations\": [] }",
+    "filter_notes": [],
+    "accepted_name": "Poecilia mexicana",
+    "synonyms": [
+      "Limia mexicana",
+      "Mollienesia mexicana",
+      "Poecilia sphenops mexicana"
+    ],
+    "historical_names": [
+      "Poecilia mexicana mexicana"
+    ],
+    "common_names": [
+      "Shortfin Molly",
+      "Mexican Molly",
+      "Atlantic Molly"
+    ],
+    "spelling_variants": [],
+    "abbreviations": []
+  },
+  "Pogonophryne albipinna": {
+    "status": "completed",
+    "error": "",
+    "generated_at": "2026-05-29T09:43:37+00:00",
+    "model": "deepseek-v4-flash",
+    "raw_model_output": "{ \"accepted_name\": \"Pogonophryne albipinna\", \"synonyms\": [], \"historical_names\": [], \"common_names\": [\"whitefin plunderfish\"], \"spelling_variants\": [], \"abbreviations\": [] }",
+    "filter_notes": [],
+    "accepted_name": "Pogonophryne albipinna",
+    "synonyms": [],
+    "historical_names": [],
+    "common_names": [
+      "whitefin plunderfish"
+    ],
+    "spelling_variants": [],
+    "abbreviations": []
+  },
+  "Pseudochaenichthys georgianus": {
+    "status": "completed",
+    "error": "",
+    "generated_at": "2026-05-29T09:43:46+00:00",
+    "model": "deepseek-v4-flash",
+    "raw_model_output": "{\"accepted_name\":\"Pseudochaenichthys georgianus\",\"synonyms\":[\"Chaenichthys georgianus\"],\"historical_names\":[\"Chaenichthys georgianus\"],\"common_names\":[\"South Georgia icefish\",\"Georgian icefish\"],\"spelling_variants\":[\"Pseudochenichthys georgianus\"],\"abbreviations\":[]}",
+    "filter_notes": [],
+    "accepted_name": "Pseudochaenichthys georgianus",
+    "synonyms": [
+      "Chaenichthys georgianus"
+    ],
+    "historical_names": [
+      "Chaenichthys georgianus"
+    ],
+    "common_names": [
+      "South Georgia icefish",
+      "Georgian icefish"
+    ],
+    "spelling_variants": [
+      "Pseudochenichthys georgianus"
+    ],
+    "abbreviations": []
+  },
+  "Pseudoliparis swirei": {
+    "status": "completed",
+    "error": "",
+    "generated_at": "2026-05-29T09:43:51+00:00",
+    "model": "deepseek-v4-flash",
+    "raw_model_output": "{ \"accepted_name\": \"Pseudoliparis swirei\", \"synonyms\": [], \"historical_names\": [], \"common_names\": [\"Mariana snailfish\", \"Mariana hadal snailfish\"], \"spelling_variants\": [], \"abbreviations\": [] }",
+    "filter_notes": [],
+    "accepted_name": "Pseudoliparis swirei",
+    "synonyms": [],
+    "historical_names": [],
+    "common_names": [
+      "Mariana snailfish",
+      "Mariana hadal snailfish"
+    ],
+    "spelling_variants": [],
+    "abbreviations": []
+  },
+  "Pseudorasbora parva": {
+    "status": "completed",
+    "error": "",
+    "generated_at": "2026-05-29T09:44:04+00:00",
+    "model": "deepseek-v4-flash",
+    "raw_model_output": "{ \"accepted_name\": \"Pseudorasbora parva\", \"synonyms\": [\"Leuciscus parvus\"], \"historical_names\": [], \"common_names\": [\"topmouth gudgeon\", \"stone moroko\", \"false harlequin\", \"Chinese false gudgeon\"], \"spelling_variants\": [], \"abbreviations\": [\"P. parva\"] }",
+    "filter_notes": [],
+    "accepted_name": "Pseudorasbora parva",
+    "synonyms": [
+      "Leuciscus parvus"
+    ],
+    "historical_names": [],
+    "common_names": [
+      "topmouth gudgeon",
+      "stone moroko",
+      "false harlequin",
+      "Chinese false gudgeon"
+    ],
+    "spelling_variants": [],
+    "abbreviations": [
+      "P. parva"
+    ]
+  },
+  "Pundamilia nyererei": {
+    "status": "completed",
+    "error": "",
+    "generated_at": "2026-05-29T09:44:10+00:00",
+    "model": "deepseek-v4-flash",
+    "raw_model_output": "{ \"accepted_name\": \"Pundamilia nyererei\", \"synonyms\": [\"Haplochromis nyererei\"], \"historical_names\": [\"Haplochromis nyererei\"], \"common_names\": [\"Nyerere's cichlid\", \"Nyererei\", \"Red-back cichlid\"], \"spelling_variants\": [\"Pundamilia nyerere\"], \"abbreviations\": [] }",
+    "filter_notes": [
+      "filtered_common_name_genus_only:Nyererei"
+    ],
+    "accepted_name": "Pundamilia nyererei",
+    "synonyms": [
+      "Haplochromis nyererei"
+    ],
+    "historical_names": [
+      "Haplochromis nyererei"
+    ],
+    "common_names": [
+      "Nyerere's cichlid",
+      "Red-back cichlid"
+    ],
+    "spelling_variants": [
+      "Pundamilia nyerere"
+    ],
+    "abbreviations": []
+  },
+  "Pungitius pungitius": {
+    "status": "completed",
+    "error": "",
+    "generated_at": "2026-05-29T09:44:22+00:00",
+    "model": "deepseek-v4-flash",
+    "raw_model_output": "{ \"accepted_name\": \"Pungitius pungitius\", \"synonyms\": [ \"Gasterosteus pungitius\", \"Pygosteus pungitius\", \"Pungitius pungitius pungitius\", \"Gasterosteus pungitius pungitius\" ], \"historical_names\": [ \"Gasterosteus pungitius\", \"Pungitius pungitius typicus\", \"Pungitius occidentalis\" ], \"common_names\": [ \"ninespine stickleback\", \"nine-spined stickleback\", \"ten-spined stickleback\", \"little stickleback\" ], \"spelling_variants\": [ \"Pungitius pungitus\", \"Pungitius pugitius\", \"Pungitus pungitius\" ], \"abbreviations\": [ \"Pp\" ] }",
+    "filter_notes": [
+      "filtered_abbreviation_genus_only:Pp"
+    ],
+    "accepted_name": "Pungitius pungitius",
+    "synonyms": [
+      "Gasterosteus pungitius",
+      "Pygosteus pungitius",
+      "Pungitius pungitius pungitius",
+      "Gasterosteus pungitius pungitius"
+    ],
+    "historical_names": [
+      "Gasterosteus pungitius",
+      "Pungitius pungitius typicus",
+      "Pungitius occidentalis"
+    ],
+    "common_names": [
+      "ninespine stickleback",
+      "nine-spined stickleback",
+      "ten-spined stickleback",
+      "little stickleback"
+    ],
+    "spelling_variants": [
+      "Pungitius pungitus",
+      "Pungitius pugitius",
+      "Pungitus pungitius"
+    ],
+    "abbreviations": []
+  },
+  "Puntigrus tetrazona": {
+    "status": "completed",
+    "error": "",
+    "generated_at": "2026-05-29T09:44:26+00:00",
+    "model": "deepseek-v4-flash",
+    "raw_model_output": "{ \"accepted_name\": \"Puntigrus tetrazona\", \"synonyms\": [\"Barbus tetrazona\", \"Puntius tetrazona\", \"Capoeta tetrazona\", \"Barbus tetrazona partipentazona\"], \"historical_names\": [\"Barbus tetrazona\", \"Puntius tetrazona\"], \"common_names\": [\"tiger barb\", \"Sumatra barb\", \"partbelt barb\"], \"spelling_variants\": [], \"abbreviations\": [] }",
+    "filter_notes": [],
+    "accepted_name": "Puntigrus tetrazona",
+    "synonyms": [
+      "Barbus tetrazona",
+      "Puntius tetrazona",
+      "Capoeta tetrazona",
+      "Barbus tetrazona partipentazona"
+    ],
+    "historical_names": [
+      "Barbus tetrazona",
+      "Puntius tetrazona"
+    ],
+    "common_names": [
+      "tiger barb",
+      "Sumatra barb",
+      "partbelt barb"
+    ],
+    "spelling_variants": [],
+    "abbreviations": []
+  },
+  "Salmo salar": {
+    "status": "completed",
+    "error": "",
+    "generated_at": "2026-05-29T09:44:41+00:00",
+    "model": "deepseek-v4-flash",
+    "raw_model_output": "{ \"accepted_name\": \"Salmo salar\", \"synonyms\": [\"Salmo salar salar\", \"Trutta salar\"], \"historical_names\": [], \"common_names\": [\"Atlantic salmon\"], \"spelling_variants\": [\"Salmo saler\", \"Salmon salar\"], \"abbreviations\": [\"S. salar\"] }",
+    "filter_notes": [],
+    "accepted_name": "Salmo salar",
+    "synonyms": [
+      "Salmo salar salar",
+      "Trutta salar"
+    ],
+    "historical_names": [],
+    "common_names": [
+      "Atlantic salmon"
+    ],
+    "spelling_variants": [
+      "Salmo saler",
+      "Salmon salar"
+    ],
+    "abbreviations": [
+      "S. salar"
+    ]
+  },
+  "Salmo trutta": {
+    "status": "completed",
+    "error": "",
+    "generated_at": "2026-05-29T09:44:45+00:00",
+    "model": "deepseek-v4-flash",
+    "raw_model_output": "{ \"accepted_name\": \"Salmo trutta\", \"synonyms\": [ \"Salmo trutta fario\", \"Salmo trutta lacustris\", \"Salmo trutta trutta\", \"Salmo eriox\", \"Salmo faris\" ], \"historical_names\": [ \"Salmo fario\", \"Salmo lacustris\", \"Salmo trutta caspius\" ], \"common_names\": [ \"brown trout\", \"sea trout\", \"lake trout\" ], \"spelling_variants\": [], \"abbreviations\": [] }",
+    "filter_notes": [],
+    "accepted_name": "Salmo trutta",
+    "synonyms": [
+      "Salmo trutta fario",
+      "Salmo trutta lacustris",
+      "Salmo trutta trutta",
+      "Salmo eriox",
+      "Salmo faris"
+    ],
+    "historical_names": [
+      "Salmo fario",
+      "Salmo lacustris",
+      "Salmo trutta caspius"
+    ],
+    "common_names": [
+      "brown trout",
+      "sea trout",
+      "lake trout"
+    ],
+    "spelling_variants": [],
+    "abbreviations": []
+  },
+  "Salvelinus fontinalis": {
+    "status": "completed",
+    "error": "",
+    "generated_at": "2026-05-29T09:44:50+00:00",
+    "model": "deepseek-v4-flash",
+    "raw_model_output": "{ \"accepted_name\": \"Salvelinus fontinalis\", \"synonyms\": [\"Salmo fontinalis\"], \"historical_names\": [], \"common_names\": [\"brook trout\", \"brook char\", \"eastern brook trout\", \"speckled trout\"], \"spelling_variants\": [\"Salvelinus fontinalus\"], \"abbreviations\": [\"BKT\"] }",
+    "filter_notes": [
+      "filtered_abbreviation_genus_only:BKT"
+    ],
+    "accepted_name": "Salvelinus fontinalis",
+    "synonyms": [
+      "Salmo fontinalis"
+    ],
+    "historical_names": [],
+    "common_names": [
+      "brook trout",
+      "brook char",
+      "eastern brook trout",
+      "speckled trout"
+    ],
+    "spelling_variants": [
+      "Salvelinus fontinalus"
+    ],
+    "abbreviations": []
+  },
+  "Salvelinus namaycush": {
+    "status": "completed",
+    "error": "",
+    "generated_at": "2026-05-29T09:44:58+00:00",
+    "model": "deepseek-v4-flash",
+    "raw_model_output": "{ \"accepted_name\": \"Salvelinus namaycush\", \"synonyms\": [ \"Cristivomer namaycush\", \"Salmo namaycush\" ], \"historical_names\": [], \"common_names\": [ \"lake trout\", \"lake char\", \"mackinaw\", \"grey trout\", \"Great Lakes trout\", \"togue\", \"salmon trout\" ], \"spelling_variants\": [], \"abbreviations\": [] }",
+    "filter_notes": [
+      "filtered_common_name_genus_only:mackinaw",
+      "filtered_common_name_genus_only:togue"
+    ],
+    "accepted_name": "Salvelinus namaycush",
+    "synonyms": [
+      "Cristivomer namaycush",
+      "Salmo namaycush"
+    ],
+    "historical_names": [],
+    "common_names": [
+      "lake trout",
+      "lake char",
+      "grey trout",
+      "Great Lakes trout",
+      "salmon trout"
+    ],
+    "spelling_variants": [],
+    "abbreviations": []
+  },
+  "Sander lucioperca": {
+    "status": "completed",
+    "error": "",
+    "generated_at": "2026-05-29T09:45:03+00:00",
+    "model": "deepseek-v4-flash",
+    "raw_model_output": "{ \"accepted_name\": \"Sander lucioperca\", \"synonyms\": [ \"Lucioperca lucioperca\", \"Stizostedion lucioperca\", \"Perca lucioperca\" ], \"historical_names\": [ \"Lucioperca sandra\" ], \"common_names\": [ \"zander\", \"pike-perch\", \"sander\", \"sandre\" ], \"spelling_variants\": [ \"Sander lucioperca\", \"Lucioperca lucioperca\", \"Stizostedion lucioperca\" ], \"abbreviations\": [ \"S. lucioperca\" ] }",
+    "filter_notes": [
+      "filtered_common_name_genus_only:zander",
+      "filtered_common_name_genus_only:pike-perch",
+      "filtered_common_name_genus_only:sander",
+      "filtered_common_name_genus_only:sandre"
+    ],
+    "accepted_name": "Sander lucioperca",
+    "synonyms": [
+      "Lucioperca lucioperca",
+      "Stizostedion lucioperca",
+      "Perca lucioperca"
+    ],
+    "historical_names": [
+      "Lucioperca sandra"
+    ],
+    "common_names": [],
+    "spelling_variants": [
+      "Sander lucioperca",
+      "Lucioperca lucioperca",
+      "Stizostedion lucioperca"
+    ],
+    "abbreviations": [
+      "S. lucioperca"
+    ]
+  },
+  "Scophthalmus maximus": {
+    "status": "completed",
+    "error": "",
+    "generated_at": "2026-05-29T09:45:06+00:00",
+    "model": "deepseek-v4-flash",
+    "raw_model_output": "{\"accepted_name\":\"Scophthalmus maximus\",\"synonyms\":[\"Psetta maxima\",\"Rhombus maximus\"],\"historical_names\":[\"Pleuronectes maximus\",\"Bothus maximus\"],\"common_names\":[\"turbot\",\"European turbot\",\"black fluke\"],\"spelling_variants\":[\"Scophthalmus maxima\"],\"abbreviations\":[]}",
+    "filter_notes": [
+      "filtered_common_name_genus_only:turbot"
+    ],
+    "accepted_name": "Scophthalmus maximus",
+    "synonyms": [
+      "Psetta maxima",
+      "Rhombus maximus"
+    ],
+    "historical_names": [
+      "Pleuronectes maximus",
+      "Bothus maximus"
+    ],
+    "common_names": [
+      "European turbot",
+      "black fluke"
+    ],
+    "spelling_variants": [
+      "Scophthalmus maxima"
+    ],
+    "abbreviations": []
+  },
+  "Sebastes umbrosus": {
+    "status": "completed",
+    "error": "",
+    "generated_at": "2026-05-29T09:45:12+00:00",
+    "model": "deepseek-v4-flash",
+    "raw_model_output": "{ \"accepted_name\": \"Sebastes umbrosus\", \"synonyms\": [\"Sebastodes umbrosus\", \"Sebastichthys umbrosus\"], \"historical_names\": [\"Sebastodes umbrosus\", \"Sebastichthys umbrosus\"], \"common_names\": [\"swarthy rockfish\", \"umbrose rockfish\"], \"spelling_variants\": [], \"abbreviations\": [] }",
+    "filter_notes": [],
+    "accepted_name": "Sebastes umbrosus",
+    "synonyms": [
+      "Sebastodes umbrosus",
+      "Sebastichthys umbrosus"
+    ],
+    "historical_names": [
+      "Sebastodes umbrosus",
+      "Sebastichthys umbrosus"
+    ],
+    "common_names": [
+      "swarthy rockfish",
+      "umbrose rockfish"
+    ],
+    "spelling_variants": [],
+    "abbreviations": []
+  },
+  "Seriola dumerili": {
+    "status": "completed",
+    "error": "",
+    "generated_at": "2026-06-12T06:56:45+00:00",
+    "model": "deepseek-v4-flash",
+    "raw_model_output": "{ \"accepted_name\": \"Seriola dumerili\", \"synonyms\": [ \"Seriola dumerilii\", \"Caranx dumerili\", \"Caranx dumerilii\", \"Seriola boscii\", \"Seriola gigas\", \"Seriola purpurascens\" ], \"historical_names\": [ \"Caranx dumerili Risso, 1810\", \"Seriola boscii Valenciennes, 1833\", \"Seriola gigas Poey, 1860\", \"Seriola purpurascens Temminck & Schlegel, 1845\" ], \"common_names\": [ \"greater amberjack\", \"great amberjack\", \"amberjack\", \"king amberjack\", \"purple amberjack\", \"golden amberjack\", \"yellowtail amberjack\" ], \"spelling_variants\": [ \"Seriola dumerilii\", \"Caranx dumerilii\" ], \"abbreviations\": [ \"S. dumerili\", \"S. dumerilii\" ] }",
+    "filter_notes": [
+      "filtered_common_name_genus_only:amberjack"
+    ],
+    "accepted_name": "Seriola dumerili",
+    "synonyms": [
+      "Seriola dumerilii",
+      "Caranx dumerili",
+      "Caranx dumerilii",
+      "Seriola boscii",
+      "Seriola gigas",
+      "Seriola purpurascens"
+    ],
+    "historical_names": [
+      "Caranx dumerili Risso, 1810",
+      "Seriola boscii Valenciennes, 1833",
+      "Seriola gigas Poey, 1860",
+      "Seriola purpurascens Temminck & Schlegel, 1845"
+    ],
+    "common_names": [
+      "greater amberjack",
+      "great amberjack",
+      "king amberjack",
+      "purple amberjack",
+      "golden amberjack",
+      "yellowtail amberjack"
+    ],
+    "spelling_variants": [
+      "Seriola dumerilii",
+      "Caranx dumerilii"
+    ],
+    "abbreviations": [
+      "S. dumerili",
+      "S. dumerilii"
+    ]
+  },
+  "Silurus asotus": {
+    "status": "completed",
+    "error": "",
+    "generated_at": "2026-05-29T09:45:25+00:00",
+    "model": "deepseek-v4-flash",
+    "raw_model_output": "{ \"accepted_name\": \"Silurus asotus\", \"synonyms\": [ \"Parasilurus asotus\", \"Silurus japonicus\", \"Silurus xanthocephalus\" ], \"historical_names\": [], \"common_names\": [ \"Amur catfish\", \"Japanese common catfish\", \"Japanese catfish\", \"Namazu\" ], \"spelling_variants\": [], \"abbreviations\": [] }",
+    "filter_notes": [
+      "filtered_common_name_genus_only:Namazu"
+    ],
+    "accepted_name": "Silurus asotus",
+    "synonyms": [
+      "Parasilurus asotus",
+      "Silurus japonicus",
+      "Silurus xanthocephalus"
+    ],
+    "historical_names": [],
+    "common_names": [
+      "Amur catfish",
+      "Japanese common catfish",
+      "Japanese catfish"
+    ],
+    "spelling_variants": [],
+    "abbreviations": []
+  },
+  "Sparus aurata": {
+    "status": "completed",
+    "error": "",
+    "generated_at": "2026-05-29T09:45:31+00:00",
+    "model": "deepseek-v4-flash",
+    "raw_model_output": "{ \"accepted_name\": \"Sparus aurata\", \"synonyms\": [\"Chrysophrys aurata\", \"Sparus auratus\"], \"historical_names\": [\"Aurata aurata\", \"Chrysophrys aurata var. aurata\"], \"common_names\": [\"Gilthead seabream\", \"Gilthead\", \"Dorade\", \"Orata\", \"Dorada\"], \"spelling_variants\": [\"Sparus auratus\"], \"abbreviations\": [] }",
+    "filter_notes": [
+      "filtered_common_name_genus_only:Gilthead",
+      "filtered_common_name_genus_only:Dorade",
+      "filtered_common_name_genus_only:Orata",
+      "filtered_common_name_genus_only:Dorada"
+    ],
+    "accepted_name": "Sparus aurata",
+    "synonyms": [
+      "Chrysophrys aurata",
+      "Sparus auratus"
+    ],
+    "historical_names": [
+      "Aurata aurata",
+      "Chrysophrys aurata var. aurata"
+    ],
+    "common_names": [
+      "Gilthead seabream"
+    ],
+    "spelling_variants": [
+      "Sparus auratus"
+    ],
+    "abbreviations": []
+  },
+  "Tachysurus fulvidraco": {
+    "status": "completed",
+    "error": "",
+    "generated_at": "2026-05-29T09:45:37+00:00",
+    "model": "deepseek-v4-flash",
+    "raw_model_output": "{ \"accepted_name\": \"Tachysurus fulvidraco\", \"synonyms\": [ \"Pelteobagrus fulvidraco\", \"Pseudobagrus fulvidraco\", \"Bagrus fulvidraco\", \"Liocassis fulvidraco\", \"Macrones fulvidraco\" ], \"historical_names\": [ \"Arius fulvidraco\", \"Bagrus fulvidraco\" ], \"common_names\": [ \"Yellow catfish\", \"Korean bullhead\", \"Yellowhead catfish\", \"Huangyayu\" ], \"spelling_variants\": [], \"abbreviations\": [] }",
+    "filter_notes": [
+      "filtered_common_name_genus_only:Huangyayu"
+    ],
+    "accepted_name": "Tachysurus fulvidraco",
+    "synonyms": [
+      "Pelteobagrus fulvidraco",
+      "Pseudobagrus fulvidraco",
+      "Bagrus fulvidraco",
+      "Liocassis fulvidraco",
+      "Macrones fulvidraco"
+    ],
+    "historical_names": [
+      "Arius fulvidraco",
+      "Bagrus fulvidraco"
+    ],
+    "common_names": [
+      "Yellow catfish",
+      "Korean bullhead",
+      "Yellowhead catfish"
+    ],
+    "spelling_variants": [],
+    "abbreviations": []
+  },
+  "Triplophysa dalaica": {
+    "status": "completed",
+    "error": "",
+    "generated_at": "2026-05-29T09:45:41+00:00",
+    "model": "deepseek-v4-flash",
+    "raw_model_output": "{ \"accepted_name\": \"Triplophysa dalaica\", \"synonyms\": [\"Nemacheilus dalaicus\"], \"historical_names\": [\"Nemacheilus dalaicus\"], \"common_names\": [\"Dalaica stone loach\", \"Dalaica loach\"], \"spelling_variants\": [\"Triplophysa dalaicus\"], \"abbreviations\": [] }",
+    "filter_notes": [],
+    "accepted_name": "Triplophysa dalaica",
+    "synonyms": [
+      "Nemacheilus dalaicus"
+    ],
+    "historical_names": [
+      "Nemacheilus dalaicus"
+    ],
+    "common_names": [
+      "Dalaica stone loach",
+      "Dalaica loach"
+    ],
+    "spelling_variants": [
+      "Triplophysa dalaicus"
+    ],
+    "abbreviations": []
+  },
+  "Triplophysa rosa": {
+    "status": "completed",
+    "error": "",
+    "generated_at": "2026-05-29T09:45:45+00:00",
+    "model": "deepseek-v4-flash",
+    "raw_model_output": "{\"accepted_name\":\"Triplophysa rosa\",\"synonyms\":[],\"historical_names\":[],\"common_names\":[],\"spelling_variants\":[],\"abbreviations\":[]}",
+    "filter_notes": [],
+    "accepted_name": "Triplophysa rosa",
+    "synonyms": [],
+    "historical_names": [],
+    "common_names": [],
+    "spelling_variants": [],
+    "abbreviations": []
+  },
+  "Triplophysa tibetana": {
+    "status": "completed",
+    "error": "",
+    "generated_at": "2026-05-29T09:45:57+00:00",
+    "model": "deepseek-v4-flash",
+    "raw_model_output": "{ \"accepted_name\": \"Triplophysa tibetana\", \"synonyms\": [ \"Nemachilus tibetanus\", \"Barbatula tibetana\", \"Noemacheilus tibetanus\" ], \"historical_names\": [], \"common_names\": [ \"Tibetan loach\", \"Tibetan stone loach\" ], \"spelling_variants\": [], \"abbreviations\": [] }",
+    "filter_notes": [],
+    "accepted_name": "Triplophysa tibetana",
+    "synonyms": [
+      "Nemachilus tibetanus",
+      "Barbatula tibetana",
+      "Noemacheilus tibetanus"
+    ],
+    "historical_names": [],
+    "common_names": [
+      "Tibetan loach",
+      "Tibetan stone loach"
+    ],
+    "spelling_variants": [],
+    "abbreviations": []
+  },
+  "Xyrauchen texanus": {
+    "status": "completed",
+    "error": "",
+    "generated_at": "2026-05-29T09:46:05+00:00",
+    "model": "deepseek-v4-flash",
+    "raw_model_output": "{ \"accepted_name\": \"Xyrauchen texanus\", \"synonyms\": [\"Catostomus texanus\"], \"historical_names\": [], \"common_names\": [\"razorback sucker\", \"humpback sucker\"], \"spelling_variants\": [\"razor-back sucker\", \"razor back sucker\", \"hump-back sucker\", \"hump back sucker\"], \"abbreviations\": [\"X. texanus\"] }",
+    "filter_notes": [],
+    "accepted_name": "Xyrauchen texanus",
+    "synonyms": [
+      "Catostomus texanus"
+    ],
+    "historical_names": [],
+    "common_names": [
+      "razorback sucker",
+      "humpback sucker"
+    ],
+    "spelling_variants": [
+      "razor-back sucker",
+      "razor back sucker",
+      "hump-back sucker",
+      "hump back sucker"
+    ],
+    "abbreviations": [
+      "X. texanus"
+    ]
+  },
+  "Zoarces viviparus": {
+    "status": "completed",
+    "error": "",
+    "generated_at": "2026-05-29T09:46:18+00:00",
+    "model": "deepseek-v4-flash",
+    "raw_model_output": "{ \"accepted_name\": \"Zoarces viviparus\", \"synonyms\": [\"Blennius viviparus\", \"Zoarces blennioides\", \"Zoarces juglandarius\"], \"historical_names\": [\"Viviparous blenny\"], \"common_names\": [\"Viviparous eelpout\", \"European eelpout\", \"Eelpout\"], \"spelling_variants\": [\"Zoarces viviparis\", \"Zoarces viviperus\", \"Zoraces viviparus\", \"Zoarces viviparous\"], \"abbreviations\": [\"Z. viviparus\"] }",
+    "filter_notes": [
+      "filtered_common_name_genus_only:Eelpout"
+    ],
+    "accepted_name": "Zoarces viviparus",
+    "synonyms": [
+      "Blennius viviparus",
+      "Zoarces blennioides",
+      "Zoarces juglandarius"
+    ],
+    "historical_names": [
+      "Viviparous blenny"
+    ],
+    "common_names": [
+      "Viviparous eelpout",
+      "European eelpout"
+    ],
+    "spelling_variants": [
+      "Zoarces viviparis",
+      "Zoarces viviperus",
+      "Zoraces viviparus",
+      "Zoarces viviparous"
+    ],
+    "abbreviations": [
+      "Z. viviparus"
+    ]
+  }
+}

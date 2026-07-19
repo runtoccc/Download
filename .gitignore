@@ -2,12 +2,41 @@ __pycache__/
 *.pyc
 *.pyo
 *.pyd
+.venv/
+.env
+*.log
+*.zip
+
+# Secrets and machine-local configuration
+deepseek_config.local.json
+*credentials*.json
+*secrets*.json
+
+# Models and downloaded/full-text corpora
+models/
+corpus_v2/
+colab_bundle/
+gpu_rerun_bundle/
+fish_omics_panorama/
+fish_omics_project/
+output/
+tmp/
+data/raw/external_oa/
+data/raw/scansci/
+data/raw/skills/
+data/weekly_pubmed/
+data/doi/
+data/final_manifest.csv
+data/journal_metrics.csv
+discovery_output/
 
 outputs/*
 handoff/
 nohup.out
 
 data/archive/*
+data/ALL_manifest.csv
+data/left.csv
 data/cache/*
 data/exports/*
 data/manifests/
@@ -15,8 +44,11 @@ data/processed/
 data/raw/pmc/logs/*
 data/raw/pmc/oa_tgz/*
 data/raw/pmc/pdf/*
+data/raw_metrics/*
 data/raw/pmc/xml/*
 data/*.tmp
+species_aliases.generated.json.tmp
+data/discovery/**/*.tmp
 
 !.gitkeep
 !data/.gitkeep

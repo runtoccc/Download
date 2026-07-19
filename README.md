@@ -1,42 +1,153 @@
-# PMC OA Pipeline
+# Literature Discovery & OA Download Pipeline
 
-This project uses a single main script:
+一套从“研究对象清单”出发，完成检索词扩展、PubMed 等数据库召回、SciBERT 相关性筛选、PMID/DOI 清单整理，并按合法开放获取（Open Access, OA）路径下载全文的可复现流程。
 
-- `1.py`
-  The current pipeline for PMID -> PMC OA lookup -> PDF/XML download.
+这个仓库最初用于鱼类物种文献收集，但核心方法并不依赖鱼类：把 `fishname.txt` 换成目标领域的对象清单，并调整标注规则，就可以迁移到植物、微生物、疾病、基因或其他专题。
 
-`1.py` is designed for the current workflow:
+## 流程概览
 
-1. Resolve `PMID -> DOI / PMCID / title / year / journal`
-2. Match records against official PMC OA indexes
-3. Build `pmc_targets.csv`
-4. Download PMC XML/tar.gz and PMC non-commercial PDFs
-5. Export uncovered records for later fallback work
-6. Write a final report
-
-It does not directly download from Europe PMC, Unpaywall, OpenAlex, or publisher sites.
-
-## Quick Start
-
-```powershell
-cd F:\desktop\project\03_AI-ready\Download
-conda activate oacess
-$env:NCBI_EMAIL="839129865@qq.com"
-D:\Anaconda\envs\oacess\python.exe -m pip install -r requirements.txt
+```text
+研究问题
+  -> 整理物种/主题词表
+  -> DeepSeek 扩展学名、旧名、俗名和拼写变体
+  -> PubMed / Europe PMC / OpenAlex 全量元数据召回
+  -> DOI / PMID / PMCID / 标题+年份去重
+  -> 构建标注集
+  -> 训练 SciBERT 二分类模型
+  -> 对全部候选文献筛选
+  -> 导出 PMID / DOI 总表
+  -> PMC OA 匹配与 XML/PDF 下载
+  -> 输出缺失全文清单，供其他合法 OA 来源补充
 ```
 
-Check CLI help:
+检索阶段追求高召回，允许暂时带入噪声；SciBERT 阶段负责提高精度；下载阶段只处理 PMC OA 或其他明确可合法访问的 OA 全文。PMID 是题录编号，不代表一定存在开放全文。
+
+## 代码结构
+
+| 路径 | 作用 |
+|---|---|
+| `discovery/` | 检索词构造、多源检索、去重、标注、SciBERT 训练和推理核心代码 |
+| `scripts/discover_fish_literature.py` | 从单个物种或对象清单召回文献元数据 |
+| `scripts/export_scibert_inputs.py` | 合并并导出 SciBERT 输入 |
+| `scripts/build_annotation_sample.py` | 抽取训练标注样本 |
+| `scripts/auto_label_annotation_sample.py` | 可选：用 DeepSeek 预标注，之后仍应人工复核 |
+| `scripts/validate_annotation_labels.py` | 校验标签并生成干净训练集 |
+| `scripts/split_annotation_train_val_test.py` | 划分训练、验证和测试集 |
+| `scripts/train_scibert_relevance.py` | 微调 SciBERT 相关性分类器 |
+| `scripts/run_scibert_screening.py` | 对完整候选池执行模型筛选 |
+| `scripts/build_final_manifest.py` | 合并旧 PMID 语料和新发现结果，生成最终清单 |
+| `1.py` | PMID -> PubMed 元数据 -> PMC OA 匹配 -> XML/PDF 下载 |
+| `2.py` | 只读汇总与覆盖率报告，不执行下载 |
+
+详细中文说明见 [docs/WORKFLOW_ZH.md](docs/WORKFLOW_ZH.md)。检索模块的参数说明见 [docs/discovery_usage_zh.md](docs/discovery_usage_zh.md)。
+
+## 安装
+
+推荐 Python 3.10+。
 
 ```powershell
-D:\Anaconda\envs\oacess\python.exe 1.py --help
+git clone https://github.com/runtoccc/Download.git
+cd Download
+python -m venv .venv
+.\.venv\Scripts\Activate.ps1
+python -m pip install -r requirements.txt
 ```
 
-## Recommended Smoke Test
-
-This runs the full pipeline on 100 records without writing article files:
+训练和运行 SciBERT 时再安装机器学习依赖：
 
 ```powershell
-D:\Anaconda\envs\oacess\python.exe 1.py `
+python -m pip install -r requirements-ml.txt
+```
+
+## 1. 准备对象清单
+
+`fishname.txt` 展示了批量输入格式，每行一个物种名，行首的 `- ` 可以省略：
+
+```text
+- Ameiurus melas
+- Astyanax mexicanus
+- Carassius auratus
+```
+
+单物种测试不需要文件，可直接使用 `--species`。
+
+## 2. 可选：配置 DeepSeek 扩词
+
+复制模板，并仅在本地填入密钥：
+
+```powershell
+Copy-Item deepseek_config.example.json deepseek_config.local.json
+```
+
+`deepseek_config.local.json` 已被 Git 忽略。DeepSeek 仅用于生成 accepted name、synonym、historical name、common name、拼写变体和缩写；调用失败时会自动退化为原始输入词检索。
+
+## 3. 召回文献元数据
+
+先用单个物种做冒烟测试：
+
+```powershell
+$env:NCBI_EMAIL="your_email@example.com"
+python scripts/discover_fish_literature.py `
+  --species "Ameiurus melas" `
+  --sources pubmed,europepmc,openalex `
+  --force
+```
+
+确认输出正常后运行整个清单：
+
+```powershell
+python scripts/discover_fish_literature.py --fishname-file fishname.txt
+```
+
+主要输出：
+
+- `discovery_output/by_species/<slug>/search_terms.json`：实际使用的检索词；
+- `*_raw.jsonl`：各数据源的原始召回；
+- `metadata_candidates.csv`：单对象去重候选集；
+- `discovery_output/discovery_metadata_candidates.csv`：全局候选集。
+
+去重键优先级为 DOI -> PMID -> PMCID -> 规范化标题+年份。
+
+## 4. 构建标注集并训练 SciBERT
+
+```powershell
+python scripts/export_scibert_inputs.py
+python scripts/build_annotation_sample.py
+python scripts/auto_label_annotation_sample.py --deepseek-config deepseek_config.local.json
+```
+
+DeepSeek 预标注不能替代人工判断。复核 `discovery_output/annotation_sample.csv` 中的 `label` 和 `note` 后继续：
+
+```powershell
+python scripts/validate_annotation_labels.py
+python scripts/split_annotation_train_val_test.py
+python scripts/train_scibert_relevance.py
+python scripts/run_scibert_screening.py
+```
+
+筛选结果默认写入 `outputs/scibert_screened.csv`。模型给出的 `keep/review/drop` 应结合验证集指标和人工抽查解释，不应当作事实标签。
+
+## 5. 生成最终 PMID / DOI 清单
+
+```powershell
+python scripts/build_final_manifest.py
+```
+
+主要结果：
+
+- `data/final_manifest.csv`：最终文献总表；
+- `data/doi/doi.csv`：去重 DOI；
+- `outputs/reports/final_manifest_summary.md`：汇总报告。
+
+如果只需要进入 PMID 下载阶段，可从 `final_manifest.csv` 的 `pmid` 列导出为 TXT、CSV 或 JSON。`1.py` 支持这三种输入。
+
+## 6. 按 PMID 下载 PMC OA 全文
+
+准备一个每行一个 PMID 的文件，例如 `data/input/pmids.txt`，然后先做小规模 dry run：
+
+```powershell
+python 1.py `
+  --input data/input/pmids.txt `
   --stage all `
   --limit 100 `
   --manifest outputs/tmp/pmc_manifest_test.csv `
@@ -48,178 +159,36 @@ D:\Anaconda\envs\oacess\python.exe 1.py `
   --dry-run-download
 ```
 
-## Full Run
-
-This is the normal full run:
+正式运行：
 
 ```powershell
-D:\Anaconda\envs\oacess\python.exe 1.py `
+python 1.py `
+  --input data/input/pmids.txt `
   --stage all `
   --clean-rebuild `
   --email $env:NCBI_EMAIL
 ```
 
-If you only want XML:
+下载器会：
 
-```powershell
-D:\Anaconda\envs\oacess\python.exe 1.py `
-  --stage all `
-  --clean-rebuild `
-  --email $env:NCBI_EMAIL `
-  --download-formats xml
-```
+1. 补全 DOI、PMCID、题名、年份和期刊；
+2. 对照官方 PMC OA 索引；
+3. 建立 `data/pmc_targets.csv`；
+4. 下载允许使用的 XML/tar.gz 和非商业 OA PDF；
+5. 将未覆盖记录写入 `data/exports/fallback_uncovered.csv`。
 
-## Stage By Stage
+## 合规与边界
 
-Resolve metadata:
+- 本仓库的默认下载链只处理明确允许访问的 OA 内容；
+- PubMed 命中、PMID、PMCID 或 DOI 都不等于全文开放；
+- 付费文献只保留元数据或缺失清单，不绕过访问控制；
+- 使用 NCBI E-utilities 时请提供邮箱、遵守速率限制，批量任务建议配置 `NCBI_API_KEY`；
+- API Key、模型权重、PDF、缓存和大规模运行结果均不应提交到 Git。
 
-```powershell
-D:\Anaconda\envs\oacess\python.exe 1.py `
-  --stage resolve `
-  --email $env:NCBI_EMAIL
-```
+## 复现建议
 
-Build filtered PMC indexes:
+第一次迁移到新领域时，先用 5-10 个对象验证检索词质量，再跑全量召回；人工复核标注集；保存随机种子、模型版本、阈值和运行日期；最后随机抽查 `keep` 与 `drop` 两端，避免模型把“提到对象”误判成“研究对象”。
 
-```powershell
-D:\Anaconda\envs\oacess\python.exe 1.py `
-  --stage pmc-index `
-  --email $env:NCBI_EMAIL
-```
+## License
 
-Build PMC targets:
-
-```powershell
-D:\Anaconda\envs\oacess\python.exe 1.py `
-  --stage pmc-match
-```
-
-Download PMC content:
-
-```powershell
-D:\Anaconda\envs\oacess\python.exe 1.py `
-  --stage download-pmc `
-  --download-formats xml,pdf `
-  --workers 4
-```
-
-Export uncovered rows:
-
-```powershell
-D:\Anaconda\envs\oacess\python.exe 1.py `
-  --stage export-fallback
-```
-
-Write report:
-
-```powershell
-D:\Anaconda\envs\oacess\python.exe 1.py --stage report
-```
-
-## Main Outputs
-
-- `data/pmc_manifest.csv`
-  One row per paper. Main metadata table.
-- `data/pmc_targets.csv`
-  One row per PMC download target.
-- `data/cache/PMC-ids.csv.gz`
-  Cached raw PMC ID map.
-- `data/cache/oa_file_list.csv`
-  Cached raw PMC OA XML package list.
-- `data/cache/oa_non_comm_use_pdf.csv`
-  Cached raw PMC PDF list.
-- `data/cache/filtered_pmc_id_map.csv`
-  Filtered rows from `PMC-ids.csv.gz`.
-- `data/cache/filtered_pmc_oa_packages.csv`
-  Filtered rows from `oa_file_list.csv`.
-- `data/cache/filtered_pmc_pdf_packages.csv`
-  Filtered rows from `oa_non_comm_use_pdf.csv`.
-- `data/raw/pmc/xml`
-  Extracted XML / NXML files.
-- `data/raw/pmc/pdf`
-  Downloaded PMC PDFs.
-- `data/raw/pmc/oa_tgz`
-  Downloaded PMC tar.gz packages.
-- `data/raw/pmc/logs/download_results.csv`
-  Download log.
-- `data/exports/fallback_uncovered.csv`
-  Records not covered by the PMC OA path.
-- `data/exports/pmcids_oa.txt`
-  Matched OA PMCIDs.
-- `data/exports/dois_uncovered.txt`
-  DOIs still uncovered.
-
-## Common Status Values
-
-Manifest:
-
-- `id_status=resolved`
-- `id_status=not_resolved`
-- `pmc_oa_status=matched_xml`
-- `pmc_oa_status=matched_xml_pdf`
-- `pmc_oa_status=matched_pdf_only`
-- `pmc_oa_status=not_in_pmc_oa`
-- `pmc_oa_status=no_pmcid`
-- `pmc_oa_retracted=true`
-
-Targets:
-
-- `download_status=downloaded`
-- `download_status=already_exists`
-- `download_status=dry_run`
-- `download_status=skipped_retracted`
-- `download_status=invalid_content`
-- `download_status=download_failed`
-
-## Resume Behavior
-
-- `resolve` writes back to the manifest as it runs
-- `download-pmc` keeps writing target states and logs
-- existing `downloaded` and `already_exists` targets are skipped by default
-- use `--overwrite` to force re-download
-- use `--refresh-pmc-index` to rebuild filtered PMC index caches
-
-## Important Notes
-
-- Current backend: `--pmc-backend ftp-deprecated`
-- This backend is only a compatibility path for now
-- PMC legacy FTP files were moved under `deprecated/`
-- A future version should support a newer PMC cloud/AWS backend
-- The first `pmc-index` run is still heavy because PMC official indexes are large
-- Later reruns are faster because raw PMC index files are cached under `data/cache/`
-- PDF targets come only from `oa_non_comm_use_pdf.csv`
-- XML/tar.gz is the main target for RAG pipelines
-
-## Main CLI Options
-
-- `--input`
-- `--manifest`
-- `--pmc-targets`
-- `--cache-dir`
-- `--exports-dir`
-- `--download-dir`
-- `--download-formats`
-- `--email`
-- `--ncbi-api-key`
-- `--workers`
-- `--save-every`
-- `--refresh-pmc-index`
-- `--include-retracted`
-- `--dry-run-download`
-- `--clean-rebuild`
-- `--limit`
-- `--overwrite`
-
-## Install Requirements
-
-```powershell
-D:\Anaconda\envs\oacess\python.exe -m pip install -r requirements.txt
-```
-
-## Shell Helpers
-
-`1.sh` is a minimal wrapper that recreates required runtime directories and then runs `1.py`.
-
-`monitor_pmc.sh` tails `nohup.out`.
-
-`monitor_pmc_color.sh` tails `nohup.out` with simple color highlighting for common statuses.
+仓库当前未声明许可证。公开复用前请由维护者补充合适的开源许可证。

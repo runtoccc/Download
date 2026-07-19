@@ -1,0 +1,6 @@
+-r requirements.txt
+
+# Install a CUDA-compatible torch build when GPU training is required.
+torch>=2.2
+transformers>=4.40
+accelerate>=0.28
